@@ -35498,13 +35498,13 @@
     }
   },
   "current": {
-    "updated_at": "2026-11-28T17:49:23.245718+00:00",
+    "updated_at": "2026-11-28T23:09:46.408798+00:00",
     "collections": {
       "gid://shopify/Collection/391862550782": {
         "title": "Best selling products",
         "handle": "best-selling-collection",
         "legacy_id": "391862550782",
-        "total_qty": 80120,
+        "total_qty": 80118,
         "sku_count": 11831,
         "product_count": 11831
       },
@@ -35512,7 +35512,7 @@
         "title": "Men's Eyeglasses",
         "handle": "mens-eyeglasses",
         "legacy_id": "410150142206",
-        "total_qty": 80120,
+        "total_qty": 80118,
         "sku_count": 4466,
         "product_count": 4466
       },
@@ -35536,7 +35536,7 @@
         "title": "Eyeglasses",
         "handle": "eyeglasses",
         "legacy_id": "373525971198",
-        "total_qty": 57335,
+        "total_qty": 57333,
         "sku_count": 2234,
         "product_count": 2234
       },
@@ -35552,7 +35552,7 @@
         "title": "ALL",
         "handle": "all",
         "legacy_id": "391850787070",
-        "total_qty": 80120,
+        "total_qty": 80118,
         "sku_count": 3365,
         "product_count": 3365
       },
@@ -35560,7 +35560,7 @@
         "title": "New products",
         "handle": "new-collection",
         "legacy_id": "391862518014",
-        "total_qty": 79721,
+        "total_qty": 79719,
         "sku_count": 2966,
         "product_count": 2966
       },
@@ -35568,7 +35568,7 @@
         "title": "Women's Eyeglasses",
         "handle": "womens-eyeglasses-1",
         "legacy_id": "410149912830",
-        "total_qty": 10647,
+        "total_qty": 10645,
         "sku_count": 938,
         "product_count": 938
       },
@@ -35576,7 +35576,7 @@
         "title": "Women's Eyeglasses",
         "handle": "womens-eyeglasses",
         "legacy_id": "410151354622",
-        "total_qty": 10647,
+        "total_qty": 10645,
         "sku_count": 938,
         "product_count": 938
       },
@@ -35584,7 +35584,7 @@
         "title": "Luxury Brands",
         "handle": "luxury-brands",
         "legacy_id": "472161255678",
-        "total_qty": 2769,
+        "total_qty": 2768,
         "sku_count": 378,
         "product_count": 378
       },
@@ -35984,7 +35984,7 @@
         "title": "MISSONI",
         "handle": "missoni",
         "legacy_id": "408673911038",
-        "total_qty": 846,
+        "total_qty": 845,
         "sku_count": 74,
         "product_count": 74
       },
@@ -36344,7 +36344,7 @@
         "title": "BALENCIAGA",
         "handle": "balenciaga",
         "legacy_id": "395973296382",
-        "total_qty": 143,
+        "total_qty": 142,
         "sku_count": 71,
         "product_count": 71
       },
@@ -58460,7 +58460,7 @@
         "sku": "MISSONI-MIS-0117-0L7W-50"
       },
       "gid://shopify/ProductVariant/47010389229822": {
-        "qty": 8,
+        "qty": 7,
         "product_title": "MIS-0127-0038-51",
         "sku": "MISSONI-MIS-0127-0038-51"
       },
@@ -82445,7 +82445,7 @@
         "sku": "BALENCIAGA-BB0341O-005-58"
       },
       "gid://shopify/ProductVariant/48288329498878": {
-        "qty": 4,
+        "qty": 3,
         "product_title": "BB0341O-006-58",
         "sku": "BALENCIAGA-BB0341O-006-58"
       },
