@@ -35498,13 +35498,13 @@
     }
   },
   "current": {
-    "updated_at": "2026-11-29T20:54:02.399815+00:00",
+    "updated_at": "2026-11-30T02:21:00.262145+00:00",
     "collections": {
       "gid://shopify/Collection/391862550782": {
         "title": "Best selling products",
         "handle": "best-selling-collection",
         "legacy_id": "391862550782",
-        "total_qty": 80025,
+        "total_qty": 80022,
         "sku_count": 11831,
         "product_count": 11831
       },
@@ -35512,15 +35512,15 @@
         "title": "Men's Eyeglasses",
         "handle": "mens-eyeglasses",
         "legacy_id": "410150142206",
-        "total_qty": 80025,
-        "sku_count": 4460,
-        "product_count": 4460
+        "total_qty": 80022,
+        "sku_count": 4459,
+        "product_count": 4459
       },
       "gid://shopify/Collection/454431047934": {
         "title": "Unisex",
         "handle": "unisex",
         "legacy_id": "454431047934",
-        "total_qty": 21057,
+        "total_qty": 21056,
         "sku_count": 2617,
         "product_count": 2617
       },
@@ -35536,7 +35536,7 @@
         "title": "Eyeglasses",
         "handle": "eyeglasses",
         "legacy_id": "373525971198",
-        "total_qty": 57301,
+        "total_qty": 57300,
         "sku_count": 2232,
         "product_count": 2232
       },
@@ -35552,17 +35552,17 @@
         "title": "ALL",
         "handle": "all",
         "legacy_id": "391850787070",
-        "total_qty": 80025,
-        "sku_count": 3359,
-        "product_count": 3359
+        "total_qty": 80022,
+        "sku_count": 3358,
+        "product_count": 3358
       },
       "gid://shopify/Collection/391862518014": {
         "title": "New products",
         "handle": "new-collection",
         "legacy_id": "391862518014",
-        "total_qty": 79625,
-        "sku_count": 2959,
-        "product_count": 2959
+        "total_qty": 79622,
+        "sku_count": 2958,
+        "product_count": 2958
       },
       "gid://shopify/Collection/410149912830": {
         "title": "Women's Eyeglasses",
@@ -35584,9 +35584,9 @@
         "title": "Luxury Brands",
         "handle": "luxury-brands",
         "legacy_id": "472161255678",
-        "total_qty": 2758,
-        "sku_count": 376,
-        "product_count": 376
+        "total_qty": 2756,
+        "sku_count": 375,
+        "product_count": 375
       },
       "gid://shopify/Collection/391854031102": {
         "title": "Women's",
@@ -35616,7 +35616,7 @@
         "title": "Unisex Eyeglasses",
         "handle": "unisex-eyeglasses",
         "legacy_id": "410150043902",
-        "total_qty": 18722,
+        "total_qty": 18721,
         "sku_count": 474,
         "product_count": 474
       },
@@ -35648,9 +35648,9 @@
         "title": "Sunglasses",
         "handle": "sunglasses",
         "legacy_id": "373525872894",
-        "total_qty": 13244,
-        "sku_count": 1121,
-        "product_count": 1121
+        "total_qty": 13242,
+        "sku_count": 1120,
+        "product_count": 1120
       },
       "gid://shopify/Collection/391775912190": {
         "title": "TOMMY HILFIGER",
@@ -35664,7 +35664,7 @@
         "title": "Men's Sunglasses",
         "handle": "mens-sunglasses",
         "legacy_id": "410150076670",
-        "total_qty": 4038,
+        "total_qty": 4037,
         "sku_count": 402,
         "product_count": 402
       },
@@ -35680,17 +35680,17 @@
         "title": "SALVATORE FERRAGAMO",
         "handle": "salvatore-ferragamo",
         "legacy_id": "391775715582",
-        "total_qty": 445,
-        "sku_count": 51,
-        "product_count": 51
+        "total_qty": 444,
+        "sku_count": 50,
+        "product_count": 50
       },
       "gid://shopify/Collection/410149978366": {
         "title": "Women's Sunglasses",
         "handle": "womens-sunglasses",
         "legacy_id": "410149978366",
-        "total_qty": 6952,
-        "sku_count": 547,
-        "product_count": 547
+        "total_qty": 6951,
+        "sku_count": 546,
+        "product_count": 546
       },
       "gid://shopify/Collection/391853998334": {
         "title": "Men's",
@@ -36200,7 +36200,7 @@
         "title": "CARTIER",
         "handle": "cartier",
         "legacy_id": "411443298558",
-        "total_qty": 17,
+        "total_qty": 16,
         "sku_count": 13,
         "product_count": 13
       },
@@ -36328,7 +36328,7 @@
         "title": "PRODESIGN",
         "handle": "prodesign",
         "legacy_id": "478388125950",
-        "total_qty": 750,
+        "total_qty": 749,
         "sku_count": 107,
         "product_count": 107
       },
@@ -60555,7 +60555,7 @@
         "sku": "SF-SF2007S-260"
       },
       "gid://shopify/ProductVariant/47111135854846": {
-        "qty": 1,
+        "qty": 0,
         "product_title": "SF2007S-615",
         "sku": "SF-SF2007S-615"
       },
@@ -66040,7 +66040,7 @@
         "sku": "CARTIER-CT0532S-005"
       },
       "gid://shopify/ProductVariant/47448056201470": {
-        "qty": 2,
+        "qty": 1,
         "product_title": "CT0533S-002",
         "sku": "CARTIER-CT0533S-002"
       },
@@ -90060,7 +90060,7 @@
         "sku": "PD-4773-6032-46"
       },
       "gid://shopify/ProductVariant/48913521508606": {
-        "qty": 3,
+        "qty": 2,
         "product_title": "4774-5042-47",
         "sku": "PD-4774-5042-47"
       },
