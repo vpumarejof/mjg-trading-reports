@@ -35870,13 +35870,13 @@
     }
   },
   "current": {
-    "updated_at": "2026-12-05T17:09:40.734867+00:00",
+    "updated_at": "2026-12-05T23:13:27.361970+00:00",
     "collections": {
       "gid://shopify/Collection/391862550782": {
         "title": "Best selling products",
         "handle": "best-selling-collection",
         "legacy_id": "391862550782",
-        "total_qty": 79860,
+        "total_qty": 79857,
         "sku_count": 11955,
         "product_count": 11955
       },
@@ -35884,7 +35884,7 @@
         "title": "Men's Eyeglasses",
         "handle": "mens-eyeglasses",
         "legacy_id": "410150142206",
-        "total_qty": 79860,
+        "total_qty": 79857,
         "sku_count": 4522,
         "product_count": 4522
       },
@@ -35908,7 +35908,7 @@
         "title": "Eyeglasses",
         "handle": "eyeglasses",
         "legacy_id": "373525971198",
-        "total_qty": 57154,
+        "total_qty": 57153,
         "sku_count": 2257,
         "product_count": 2257
       },
@@ -35924,7 +35924,7 @@
         "title": "ALL",
         "handle": "all",
         "legacy_id": "391850787070",
-        "total_qty": 79860,
+        "total_qty": 79857,
         "sku_count": 3392,
         "product_count": 3392
       },
@@ -35932,15 +35932,15 @@
         "title": "New products",
         "handle": "new-collection",
         "legacy_id": "391862518014",
-        "total_qty": 79445,
-        "sku_count": 2977,
-        "product_count": 2977
+        "total_qty": 79441,
+        "sku_count": 2976,
+        "product_count": 2976
       },
       "gid://shopify/Collection/410149912830": {
         "title": "Women's Eyeglasses",
         "handle": "womens-eyeglasses-1",
         "legacy_id": "410149912830",
-        "total_qty": 10437,
+        "total_qty": 10436,
         "sku_count": 934,
         "product_count": 934
       },
@@ -35948,7 +35948,7 @@
         "title": "Women's Eyeglasses",
         "handle": "womens-eyeglasses",
         "legacy_id": "410151354622",
-        "total_qty": 10437,
+        "total_qty": 10436,
         "sku_count": 934,
         "product_count": 934
       },
@@ -35956,7 +35956,7 @@
         "title": "Luxury Brands",
         "handle": "luxury-brands",
         "legacy_id": "472161255678",
-        "total_qty": 2737,
+        "total_qty": 2734,
         "sku_count": 377,
         "product_count": 377
       },
@@ -36020,7 +36020,7 @@
         "title": "Sunglasses",
         "handle": "sunglasses",
         "legacy_id": "373525872894",
-        "total_qty": 13236,
+        "total_qty": 13234,
         "sku_count": 1129,
         "product_count": 1129
       },
@@ -36052,7 +36052,7 @@
         "title": "SALVATORE FERRAGAMO",
         "handle": "salvatore-ferragamo",
         "legacy_id": "391775715582",
-        "total_qty": 546,
+        "total_qty": 545,
         "sku_count": 55,
         "product_count": 55
       },
@@ -36060,7 +36060,7 @@
         "title": "Women's Sunglasses",
         "handle": "womens-sunglasses",
         "legacy_id": "410149978366",
-        "total_qty": 6808,
+        "total_qty": 6806,
         "sku_count": 548,
         "product_count": 548
       },
@@ -36764,7 +36764,7 @@
         "title": "ANNA-KARIN KARLSSON",
         "handle": "anna-karin-karlsson",
         "legacy_id": "485871059198",
-        "total_qty": 866,
+        "total_qty": 864,
         "sku_count": 10,
         "product_count": 10
       },
@@ -55327,7 +55327,7 @@
         "sku": "SF-SF2985-320-52"
       },
       "gid://shopify/ProductVariant/46663438336254": {
-        "qty": 2,
+        "qty": 1,
         "product_title": "SF2991-240-51",
         "sku": "SF-SF2991-240-51"
       },
@@ -86252,7 +86252,7 @@
         "sku": "AKK-SHADY-LUV-2.0-BLACK"
       },
       "gid://shopify/ProductVariant/48406940483838": {
-        "qty": 4,
+        "qty": 3,
         "product_title": "SHADY-LUV-2.0-GOLD 24K",
         "sku": "AKK-SHADY-LUV-2.0-GOLD 24K"
       },
@@ -86277,7 +86277,7 @@
         "sku": "AKK-SHADY-LUV-2.0-WHITE GOLD BLUSH MIRROR"
       },
       "gid://shopify/ProductVariant/48406955622654": {
-        "qty": 71,
+        "qty": 70,
         "product_title": "COCO-STORIES-SUMMER",
         "sku": "AKK-COCO-STORIES-SUMMER"
       },
