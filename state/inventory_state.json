@@ -36644,13 +36644,13 @@
     }
   },
   "current": {
-    "updated_at": "2026-12-18T07:33:49.642599+00:00",
+    "updated_at": "2026-12-18T14:23:40.015092+00:00",
     "collections": {
       "gid://shopify/Collection/391862550782": {
         "title": "Best selling products",
         "handle": "best-selling-collection",
         "legacy_id": "391862550782",
-        "total_qty": 83797,
+        "total_qty": 83787,
         "sku_count": 12213,
         "product_count": 12213
       },
@@ -36658,7 +36658,7 @@
         "title": "Men's Eyeglasses",
         "handle": "mens-eyeglasses",
         "legacy_id": "410150142206",
-        "total_qty": 83797,
+        "total_qty": 83787,
         "sku_count": 4909,
         "product_count": 4909
       },
@@ -36682,7 +36682,7 @@
         "title": "Eyeglasses",
         "handle": "eyeglasses",
         "legacy_id": "373525971198",
-        "total_qty": 58000,
+        "total_qty": 57993,
         "sku_count": 2371,
         "product_count": 2371
       },
@@ -36698,7 +36698,7 @@
         "title": "ALL",
         "handle": "all",
         "legacy_id": "391850787070",
-        "total_qty": 83797,
+        "total_qty": 83787,
         "sku_count": 3806,
         "product_count": 3806
       },
@@ -36706,7 +36706,7 @@
         "title": "New products",
         "handle": "new-collection",
         "legacy_id": "391862518014",
-        "total_qty": 83414,
+        "total_qty": 83404,
         "sku_count": 3423,
         "product_count": 3423
       },
@@ -36714,7 +36714,7 @@
         "title": "Women's Eyeglasses",
         "handle": "womens-eyeglasses-1",
         "legacy_id": "410149912830",
-        "total_qty": 11164,
+        "total_qty": 11158,
         "sku_count": 1007,
         "product_count": 1007
       },
@@ -36722,7 +36722,7 @@
         "title": "Women's Eyeglasses",
         "handle": "womens-eyeglasses",
         "legacy_id": "410151354622",
-        "total_qty": 11164,
+        "total_qty": 11158,
         "sku_count": 1007,
         "product_count": 1007
       },
@@ -36730,7 +36730,7 @@
         "title": "Luxury Brands",
         "handle": "luxury-brands",
         "legacy_id": "472161255678",
-        "total_qty": 3125,
+        "total_qty": 3123,
         "sku_count": 461,
         "product_count": 461
       },
@@ -36794,7 +36794,7 @@
         "title": "Sunglasses",
         "handle": "sunglasses",
         "legacy_id": "373525872894",
-        "total_qty": 16352,
+        "total_qty": 16349,
         "sku_count": 1429,
         "product_count": 1429
       },
@@ -36810,7 +36810,7 @@
         "title": "Men's Sunglasses",
         "handle": "mens-sunglasses",
         "legacy_id": "410150076670",
-        "total_qty": 4458,
+        "total_qty": 4455,
         "sku_count": 491,
         "product_count": 491
       },
@@ -36834,7 +36834,7 @@
         "title": "SALVATORE FERRAGAMO",
         "handle": "salvatore-ferragamo",
         "legacy_id": "391775715582",
-        "total_qty": 512,
+        "total_qty": 511,
         "sku_count": 51,
         "product_count": 51
       },
@@ -36970,7 +36970,7 @@
         "title": "MARC JACOBS",
         "handle": "marc-jacobs",
         "legacy_id": "391774732542",
-        "total_qty": 688,
+        "total_qty": 685,
         "sku_count": 108,
         "product_count": 108
       },
@@ -37162,7 +37162,7 @@
         "title": "TED BAKER",
         "handle": "ted-baker",
         "legacy_id": "466212126974",
-        "total_qty": 44,
+        "total_qty": 43,
         "sku_count": 9,
         "product_count": 9
       },
@@ -37210,7 +37210,7 @@
         "title": "DIOR",
         "handle": "dior",
         "legacy_id": "391774077182",
-        "total_qty": 177,
+        "total_qty": 176,
         "sku_count": 49,
         "product_count": 49
       },
@@ -37234,7 +37234,7 @@
         "title": "VERSACE",
         "handle": "versace",
         "legacy_id": "391776010494",
-        "total_qty": 260,
+        "total_qty": 258,
         "sku_count": 43,
         "product_count": 43
       },
@@ -37314,7 +37314,7 @@
         "title": "New Arrivals",
         "handle": "new-arrivals",
         "legacy_id": "407946952958",
-        "total_qty": 1557,
+        "total_qty": 1555,
         "sku_count": 255,
         "product_count": 255
       },
@@ -37602,7 +37602,7 @@
         "title": "CHAMPION",
         "handle": "champion-1",
         "legacy_id": "425337389310",
-        "total_qty": 168,
+        "total_qty": 166,
         "sku_count": 23,
         "product_count": 23
       },
@@ -58350,7 +58350,7 @@
         "sku": "TB-B218-BRN-51"
       },
       "gid://shopify/ProductVariant/46978331246846": {
-        "qty": 9,
+        "qty": 8,
         "product_title": "B218-RAS-51",
         "sku": "TB-B218-RAS-51"
       },
@@ -79315,7 +79315,7 @@
         "sku": "MJ-MARC-540-LHF-53"
       },
       "gid://shopify/ProductVariant/48011618844926": {
-        "qty": 3,
+        "qty": 2,
         "product_title": "MARC-544-807-54",
         "sku": "MJ-MARC-544-807-54"
       },
@@ -81275,7 +81275,7 @@
         "sku": "SF-SF958S-001"
       },
       "gid://shopify/ProductVariant/48112739287294": {
-        "qty": 5,
+        "qty": 4,
         "product_title": "SF960S-001",
         "sku": "SF-SF960S-001"
       },
@@ -81855,7 +81855,7 @@
         "sku": "MJ-MARC-511-09Q-53"
       },
       "gid://shopify/ProductVariant/48121215647998": {
-        "qty": 5,
+        "qty": 4,
         "product_title": "MARC-511-1ED-53",
         "sku": "MJ-MARC-511-1ED-53"
       },
@@ -87260,7 +87260,7 @@
         "sku": "MJ-MARC-796/S-NXA/9O"
       },
       "gid://shopify/ProductVariant/48493130055934": {
-        "qty": 4,
+        "qty": 3,
         "product_title": "MJ-1084-807-52",
         "sku": "MJ-MJ-1084-807-52"
       },
@@ -92770,7 +92770,7 @@
         "sku": "AT-ATP934-C03"
       },
       "gid://shopify/ProductVariant/48983155605758": {
-        "qty": 7,
+        "qty": 6,
         "product_title": "ACT-C02",
         "sku": "CHAMPION-ACT-C02"
       },
@@ -92875,7 +92875,7 @@
         "sku": "CHAMPION-SHINE-C03"
       },
       "gid://shopify/ProductVariant/48983156654334": {
-        "qty": 9,
+        "qty": 8,
         "product_title": "SOLD-C01",
         "sku": "CHAMPION-SOLD-C01"
       },
@@ -95770,7 +95770,7 @@
         "sku": "DIOR-CD50141I-052-50"
       },
       "gid://shopify/ProductVariant/67989130281214": {
-        "qty": 6,
+        "qty": 5,
         "product_title": "PETIT CDO R1I 1000",
         "sku": "DIOR-CD50143I-001-52"
       },
@@ -97495,7 +97495,7 @@
         "sku": "VERSACE-0VE1302-1001-59"
       },
       "gid://shopify/ProductVariant/68351703023870": {
-        "qty": 6,
+        "qty": 5,
         "product_title": "0VE1302-1002-57",
         "sku": "VERSACE-0VE1302-1002-57"
       },
@@ -97520,7 +97520,7 @@
         "sku": "VERSACE-0VE3356-5468-53"
       },
       "gid://shopify/ProductVariant/68351703384318": {
-        "qty": 8,
+        "qty": 7,
         "product_title": "0VE3358BF-5472-54",
         "sku": "VERSACE-0VE3358BF-5472-54"
       },
