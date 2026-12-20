@@ -36644,13 +36644,13 @@
     }
   },
   "current": {
-    "updated_at": "2026-12-20T01:57:06.859875+00:00",
+    "updated_at": "2026-12-20T07:30:52.995347+00:00",
     "collections": {
       "gid://shopify/Collection/391862550782": {
         "title": "Best selling products",
         "handle": "best-selling-collection",
         "legacy_id": "391862550782",
-        "total_qty": 83648,
+        "total_qty": 83642,
         "sku_count": 12213,
         "product_count": 12213
       },
@@ -36658,9 +36658,9 @@
         "title": "Men's Eyeglasses",
         "handle": "mens-eyeglasses",
         "legacy_id": "410150142206",
-        "total_qty": 83648,
-        "sku_count": 4906,
-        "product_count": 4906
+        "total_qty": 83642,
+        "sku_count": 4905,
+        "product_count": 4905
       },
       "gid://shopify/Collection/454431047934": {
         "title": "Unisex",
@@ -36682,7 +36682,7 @@
         "title": "Eyeglasses",
         "handle": "eyeglasses",
         "legacy_id": "373525971198",
-        "total_qty": 57941,
+        "total_qty": 57939,
         "sku_count": 2366,
         "product_count": 2366
       },
@@ -36698,15 +36698,15 @@
         "title": "ALL",
         "handle": "all",
         "legacy_id": "391850787070",
-        "total_qty": 83648,
-        "sku_count": 3799,
-        "product_count": 3799
+        "total_qty": 83642,
+        "sku_count": 3798,
+        "product_count": 3798
       },
       "gid://shopify/Collection/391862518014": {
         "title": "New products",
         "handle": "new-collection",
         "legacy_id": "391862518014",
-        "total_qty": 83263,
+        "total_qty": 83258,
         "sku_count": 3414,
         "product_count": 3414
       },
@@ -36714,7 +36714,7 @@
         "title": "Women's Eyeglasses",
         "handle": "womens-eyeglasses-1",
         "legacy_id": "410149912830",
-        "total_qty": 11133,
+        "total_qty": 11131,
         "sku_count": 1006,
         "product_count": 1006
       },
@@ -36722,7 +36722,7 @@
         "title": "Women's Eyeglasses",
         "handle": "womens-eyeglasses",
         "legacy_id": "410151354622",
-        "total_qty": 11133,
+        "total_qty": 11131,
         "sku_count": 1006,
         "product_count": 1006
       },
@@ -36730,9 +36730,9 @@
         "title": "Luxury Brands",
         "handle": "luxury-brands",
         "legacy_id": "472161255678",
-        "total_qty": 3088,
-        "sku_count": 460,
-        "product_count": 460
+        "total_qty": 3087,
+        "sku_count": 459,
+        "product_count": 459
       },
       "gid://shopify/Collection/391854031102": {
         "title": "Women's",
@@ -36794,9 +36794,9 @@
         "title": "Sunglasses",
         "handle": "sunglasses",
         "legacy_id": "373525872894",
-        "total_qty": 16265,
-        "sku_count": 1427,
-        "product_count": 1427
+        "total_qty": 16261,
+        "sku_count": 1426,
+        "product_count": 1426
       },
       "gid://shopify/Collection/391775912190": {
         "title": "TOMMY HILFIGER",
@@ -36810,7 +36810,7 @@
         "title": "Men's Sunglasses",
         "handle": "mens-sunglasses",
         "legacy_id": "410150076670",
-        "total_qty": 4420,
+        "total_qty": 4418,
         "sku_count": 490,
         "product_count": 490
       },
@@ -36842,9 +36842,9 @@
         "title": "Women's Sunglasses",
         "handle": "womens-sunglasses",
         "legacy_id": "410149978366",
-        "total_qty": 8727,
-        "sku_count": 709,
-        "product_count": 709
+        "total_qty": 8725,
+        "sku_count": 708,
+        "product_count": 708
       },
       "gid://shopify/Collection/391853998334": {
         "title": "Men's",
@@ -37122,7 +37122,7 @@
         "title": "CALVIN KLEIN JEANS",
         "handle": "calvin-klein-jeans",
         "legacy_id": "464057172222",
-        "total_qty": 336,
+        "total_qty": 335,
         "sku_count": 46,
         "product_count": 46
       },
@@ -37138,7 +37138,7 @@
         "title": "CALVIN KLEIN",
         "handle": "calvin-klein",
         "legacy_id": "393476997374",
-        "total_qty": 1008,
+        "total_qty": 1007,
         "sku_count": 111,
         "product_count": 111
       },
@@ -37402,7 +37402,7 @@
         "title": "FACE A FACE",
         "handle": "face-a-face",
         "legacy_id": "475759968510",
-        "total_qty": 2059,
+        "total_qty": 2057,
         "sku_count": 253,
         "product_count": 253
       },
@@ -37626,7 +37626,7 @@
         "title": "NAUTICA",
         "handle": "nautica",
         "legacy_id": "408975638782",
-        "total_qty": 46,
+        "total_qty": 45,
         "sku_count": 9,
         "product_count": 9
       },
@@ -79920,7 +79920,7 @@
         "sku": "FF-BLANK-2-0100"
       },
       "gid://shopify/ProductVariant/48035786096894": {
-        "qty": 6,
+        "qty": 5,
         "product_title": "BLANK-2-1008",
         "sku": "FF-BLANK-2-1008"
       },
@@ -83085,7 +83085,7 @@
         "sku": "CELINE-CL40254U-28A"
       },
       "gid://shopify/ProductVariant/48196682252542": {
-        "qty": 1,
+        "qty": 0,
         "product_title": "CL40254U 5430N",
         "sku": "CELINE-CL40254U-30N"
       },
@@ -86540,7 +86540,7 @@
         "sku": "CKJ-CKJ24629-970-56"
       },
       "gid://shopify/ProductVariant/48361936191742": {
-        "qty": 3,
+        "qty": 2,
         "product_title": "CKJ24630-001-54",
         "sku": "CKJ-CKJ24630-001-54"
       },
@@ -91910,7 +91910,7 @@
         "sku": "FF-WITTY-1-4057-50"
       },
       "gid://shopify/ProductVariant/48932971118846": {
-        "qty": 4,
+        "qty": 3,
         "product_title": "ZENIT-3-9186-55",
         "sku": "FF-ZENIT-3-9186-55"
       },
@@ -93100,7 +93100,7 @@
         "sku": "CK-CK24512S-260"
       },
       "gid://shopify/ProductVariant/67613226500350": {
-        "qty": 11,
+        "qty": 10,
         "product_title": "CK24512S-413",
         "sku": "CK-CK24512S-413"
       },
@@ -94645,7 +94645,7 @@
         "sku": "LACOSTE-L6074S-240"
       },
       "gid://shopify/ProductVariant/67641449939198": {
-        "qty": 9,
+        "qty": 8,
         "product_title": "N2223S-001",
         "sku": "NAUTICA-N2223S-001"
       },
