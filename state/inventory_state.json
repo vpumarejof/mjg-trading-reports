@@ -36644,13 +36644,13 @@
     }
   },
   "current": {
-    "updated_at": "2026-12-19T23:15:29.806493+00:00",
+    "updated_at": "2026-12-20T01:57:06.859875+00:00",
     "collections": {
       "gid://shopify/Collection/391862550782": {
         "title": "Best selling products",
         "handle": "best-selling-collection",
         "legacy_id": "391862550782",
-        "total_qty": 83651,
+        "total_qty": 83648,
         "sku_count": 12213,
         "product_count": 12213
       },
@@ -36658,7 +36658,7 @@
         "title": "Men's Eyeglasses",
         "handle": "mens-eyeglasses",
         "legacy_id": "410150142206",
-        "total_qty": 83651,
+        "total_qty": 83648,
         "sku_count": 4906,
         "product_count": 4906
       },
@@ -36682,7 +36682,7 @@
         "title": "Eyeglasses",
         "handle": "eyeglasses",
         "legacy_id": "373525971198",
-        "total_qty": 57942,
+        "total_qty": 57941,
         "sku_count": 2366,
         "product_count": 2366
       },
@@ -36698,7 +36698,7 @@
         "title": "ALL",
         "handle": "all",
         "legacy_id": "391850787070",
-        "total_qty": 83651,
+        "total_qty": 83648,
         "sku_count": 3799,
         "product_count": 3799
       },
@@ -36706,7 +36706,7 @@
         "title": "New products",
         "handle": "new-collection",
         "legacy_id": "391862518014",
-        "total_qty": 83266,
+        "total_qty": 83263,
         "sku_count": 3414,
         "product_count": 3414
       },
@@ -36794,7 +36794,7 @@
         "title": "Sunglasses",
         "handle": "sunglasses",
         "legacy_id": "373525872894",
-        "total_qty": 16267,
+        "total_qty": 16265,
         "sku_count": 1427,
         "product_count": 1427
       },
@@ -36810,7 +36810,7 @@
         "title": "Men's Sunglasses",
         "handle": "mens-sunglasses",
         "legacy_id": "410150076670",
-        "total_qty": 4421,
+        "total_qty": 4420,
         "sku_count": 490,
         "product_count": 490
       },
@@ -36842,7 +36842,7 @@
         "title": "Women's Sunglasses",
         "handle": "womens-sunglasses",
         "legacy_id": "410149978366",
-        "total_qty": 8728,
+        "total_qty": 8727,
         "sku_count": 709,
         "product_count": 709
       },
@@ -36898,7 +36898,7 @@
         "title": "CARRERA",
         "handle": "carrera",
         "legacy_id": "391773749502",
-        "total_qty": 1438,
+        "total_qty": 1437,
         "sku_count": 105,
         "product_count": 105
       },
@@ -37234,7 +37234,7 @@
         "title": "VERSACE",
         "handle": "versace",
         "legacy_id": "391776010494",
-        "total_qty": 255,
+        "total_qty": 254,
         "sku_count": 43,
         "product_count": 43
       },
@@ -37314,7 +37314,7 @@
         "title": "New Arrivals",
         "handle": "new-arrivals",
         "legacy_id": "407946952958",
-        "total_qty": 1531,
+        "total_qty": 1529,
         "sku_count": 253,
         "product_count": 253
       },
@@ -37642,7 +37642,7 @@
         "title": "CUTLER AND GROSS",
         "handle": "cutler-and-gross",
         "legacy_id": "512308904190",
-        "total_qty": 1270,
+        "total_qty": 1269,
         "sku_count": 62,
         "product_count": 62
       },
@@ -95020,7 +95020,7 @@
         "sku": "CG-CGSN-1407-B1"
       },
       "gid://shopify/ProductVariant/67667226755326": {
-        "qty": 27,
+        "qty": 26,
         "product_title": "CGSN-1408-51-A9",
         "sku": "CG-CGSN-1408-A9"
       },
@@ -97500,7 +97500,7 @@
         "sku": "VERSACE-0VE1302-1002-57"
       },
       "gid://shopify/ProductVariant/68351703056638": {
-        "qty": 9,
+        "qty": 8,
         "product_title": "0VE1307-1000-59",
         "sku": "VERSACE-0VE1307-1000-59"
       },
@@ -97975,7 +97975,7 @@
         "sku": "CARRERA-1061/S-003/9O"
       },
       "gid://shopify/ProductVariant/68367814721790": {
-        "qty": 14,
+        "qty": 13,
         "product_title": "1072/S-KY2/9O",
         "sku": "CARRERA-1072/S-KY2/9O"
       },
