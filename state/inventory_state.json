@@ -37226,13 +37226,13 @@
     }
   },
   "current": {
-    "updated_at": "2026-12-23T08:57:26.992107+00:00",
+    "updated_at": "2026-12-23T16:14:57.733692+00:00",
     "collections": {
       "gid://shopify/Collection/391862550782": {
         "title": "Best selling products",
         "handle": "best-selling-collection",
         "legacy_id": "391862550782",
-        "total_qty": 84681,
+        "total_qty": 84669,
         "sku_count": 12407,
         "product_count": 12407
       },
@@ -37240,7 +37240,7 @@
         "title": "Men's Eyeglasses",
         "handle": "mens-eyeglasses",
         "legacy_id": "410150142206",
-        "total_qty": 84681,
+        "total_qty": 84669,
         "sku_count": 5114,
         "product_count": 5114
       },
@@ -37264,7 +37264,7 @@
         "title": "Eyeglasses",
         "handle": "eyeglasses",
         "legacy_id": "373525971198",
-        "total_qty": 58542,
+        "total_qty": 58540,
         "sku_count": 2486,
         "product_count": 2486
       },
@@ -37280,7 +37280,7 @@
         "title": "ALL",
         "handle": "all",
         "legacy_id": "391850787070",
-        "total_qty": 84681,
+        "total_qty": 84669,
         "sku_count": 4003,
         "product_count": 4003
       },
@@ -37288,9 +37288,9 @@
         "title": "New products",
         "handle": "new-collection",
         "legacy_id": "391862518014",
-        "total_qty": 84291,
-        "sku_count": 3613,
-        "product_count": 3613
+        "total_qty": 84278,
+        "sku_count": 3612,
+        "product_count": 3612
       },
       "gid://shopify/Collection/410149912830": {
         "title": "Women's Eyeglasses",
@@ -37376,7 +37376,7 @@
         "title": "Sunglasses",
         "handle": "sunglasses",
         "legacy_id": "373525872894",
-        "total_qty": 16702,
+        "total_qty": 16692,
         "sku_count": 1511,
         "product_count": 1511
       },
@@ -37392,7 +37392,7 @@
         "title": "Men's Sunglasses",
         "handle": "mens-sunglasses",
         "legacy_id": "410150076670",
-        "total_qty": 4611,
+        "total_qty": 4605,
         "sku_count": 527,
         "product_count": 527
       },
@@ -37424,7 +37424,7 @@
         "title": "Women's Sunglasses",
         "handle": "womens-sunglasses",
         "legacy_id": "410149978366",
-        "total_qty": 8963,
+        "total_qty": 8959,
         "sku_count": 749,
         "product_count": 749
       },
@@ -37456,7 +37456,7 @@
         "title": "NIKE",
         "handle": "nike",
         "legacy_id": "391775125758",
-        "total_qty": 728,
+        "total_qty": 727,
         "sku_count": 122,
         "product_count": 122
       },
@@ -37616,15 +37616,15 @@
         "title": "Readers",
         "handle": "readers",
         "legacy_id": "373526069502",
-        "total_qty": 117,
-        "sku_count": 38,
-        "product_count": 38
+        "total_qty": 115,
+        "sku_count": 37,
+        "product_count": 37
       },
       "gid://shopify/Collection/391774273790": {
         "title": "EYEBOBS",
         "handle": "eyebobs",
         "legacy_id": "391774273790",
-        "total_qty": 134,
+        "total_qty": 133,
         "sku_count": 55,
         "product_count": 55
       },
@@ -37640,7 +37640,7 @@
         "title": "Women's Readers",
         "handle": "womens-readers",
         "legacy_id": "459347689726",
-        "total_qty": 74,
+        "total_qty": 73,
         "sku_count": 30,
         "product_count": 30
       },
@@ -37680,7 +37680,7 @@
         "title": "MOSCHINO",
         "handle": "moschino",
         "legacy_id": "395943837950",
-        "total_qty": 427,
+        "total_qty": 423,
         "sku_count": 50,
         "product_count": 50
       },
@@ -37720,7 +37720,7 @@
         "title": "CALVIN KLEIN",
         "handle": "calvin-klein",
         "legacy_id": "393476997374",
-        "total_qty": 999,
+        "total_qty": 995,
         "sku_count": 111,
         "product_count": 111
       },
@@ -37896,7 +37896,7 @@
         "title": "New Arrivals",
         "handle": "new-arrivals",
         "legacy_id": "407946952958",
-        "total_qty": 2202,
+        "total_qty": 2201,
         "sku_count": 395,
         "product_count": 395
       },
@@ -38016,7 +38016,7 @@
         "title": "COLUMBIA",
         "handle": "columbia",
         "legacy_id": "395943805182",
-        "total_qty": 471,
+        "total_qty": 470,
         "sku_count": 81,
         "product_count": 81
       },
@@ -38080,7 +38080,7 @@
         "title": "ELTON JOHN",
         "handle": "elton-john",
         "legacy_id": "482187051262",
-        "total_qty": 1942,
+        "total_qty": 1941,
         "sku_count": 74,
         "product_count": 74
       },
@@ -52182,7 +52182,7 @@
         "sku": "EYEBOBS-3429-10-2.50"
       },
       "gid://shopify/ProductVariant/46243449241854": {
-        "qty": 2,
+        "qty": 1,
         "product_title": "3425-19-1.25",
         "sku": "EYEBOBS-3425-19-1.25"
       },
@@ -67182,7 +67182,7 @@
         "sku": "MOSCHINO-MOS160/S-35J/2S"
       },
       "gid://shopify/ProductVariant/47432865251582": {
-        "qty": 8,
+        "qty": 5,
         "product_title": "MOS160/S-MVU/IR",
         "sku": "MOSCHINO-MOS160/S-MVU/IR"
       },
@@ -86072,7 +86072,7 @@
         "sku": "EJ-SPEAKEASY1-BURDY"
       },
       "gid://shopify/ProductVariant/48305154523390": {
-        "qty": 29,
+        "qty": 28,
         "product_title": "SPEAKEASY2-BLKBL",
         "sku": "EJ-SPEAKEASY2-BLKBL"
       },
@@ -94882,7 +94882,7 @@
         "sku": "COLUMBIA-C8032-N-002-58"
       },
       "gid://shopify/ProductVariant/67641437356286": {
-        "qty": 7,
+        "qty": 6,
         "product_title": "C8048-424-60",
         "sku": "COLUMBIA-C8048-424-60"
       },
@@ -95812,7 +95812,7 @@
         "sku": "MOSCHINO-MOS178/S-09Q/HA"
       },
       "gid://shopify/ProductVariant/67726354972926": {
-        "qty": 10,
+        "qty": 9,
         "product_title": "MOS183/S-003/9O",
         "sku": "MOSCHINO-MOS183/S-003/9O"
       },
@@ -97892,7 +97892,7 @@
         "sku": "CK-CK22522S-001"
       },
       "gid://shopify/ProductVariant/68257940930814": {
-        "qty": 8,
+        "qty": 4,
         "product_title": "CK22522S-070",
         "sku": "CK-CK22522S-070"
       },
@@ -99307,7 +99307,7 @@
         "sku": "NIKE-FQ4766-401"
       },
       "gid://shopify/ProductVariant/68479377113342": {
-        "qty": 4,
+        "qty": 3,
         "product_title": "FV2387 010 FLYFREE",
         "sku": "NIKE-FV2387-010"
       },
