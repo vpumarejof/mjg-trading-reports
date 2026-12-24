@@ -37226,13 +37226,13 @@
     }
   },
   "current": {
-    "updated_at": "2026-12-23T21:20:42.456384+00:00",
+    "updated_at": "2026-12-24T01:38:26.540578+00:00",
     "collections": {
       "gid://shopify/Collection/391862550782": {
         "title": "Best selling products",
         "handle": "best-selling-collection",
         "legacy_id": "391862550782",
-        "total_qty": 84576,
+        "total_qty": 84568,
         "sku_count": 12407,
         "product_count": 12407
       },
@@ -37240,7 +37240,7 @@
         "title": "Men's Eyeglasses",
         "handle": "mens-eyeglasses",
         "legacy_id": "410150142206",
-        "total_qty": 84576,
+        "total_qty": 84568,
         "sku_count": 5107,
         "product_count": 5107
       },
@@ -37248,7 +37248,7 @@
         "title": "Unisex",
         "handle": "unisex",
         "legacy_id": "454431047934",
-        "total_qty": 21960,
+        "total_qty": 21957,
         "sku_count": 2688,
         "product_count": 2688
       },
@@ -37264,7 +37264,7 @@
         "title": "Eyeglasses",
         "handle": "eyeglasses",
         "legacy_id": "373525971198",
-        "total_qty": 58491,
+        "total_qty": 58485,
         "sku_count": 2480,
         "product_count": 2480
       },
@@ -37280,7 +37280,7 @@
         "title": "ALL",
         "handle": "all",
         "legacy_id": "391850787070",
-        "total_qty": 84576,
+        "total_qty": 84568,
         "sku_count": 3992,
         "product_count": 3992
       },
@@ -37288,15 +37288,15 @@
         "title": "New products",
         "handle": "new-collection",
         "legacy_id": "391862518014",
-        "total_qty": 84185,
-        "sku_count": 3601,
-        "product_count": 3601
+        "total_qty": 84175,
+        "sku_count": 3599,
+        "product_count": 3599
       },
       "gid://shopify/Collection/410149912830": {
         "title": "Women's Eyeglasses",
         "handle": "womens-eyeglasses-1",
         "legacy_id": "410149912830",
-        "total_qty": 11394,
+        "total_qty": 11392,
         "sku_count": 1063,
         "product_count": 1063
       },
@@ -37304,7 +37304,7 @@
         "title": "Women's Eyeglasses",
         "handle": "womens-eyeglasses",
         "legacy_id": "410151354622",
-        "total_qty": 11394,
+        "total_qty": 11392,
         "sku_count": 1063,
         "product_count": 1063
       },
@@ -37344,7 +37344,7 @@
         "title": "Unisex Eyeglasses",
         "handle": "unisex-eyeglasses",
         "legacy_id": "410150043902",
-        "total_qty": 18786,
+        "total_qty": 18785,
         "sku_count": 489,
         "product_count": 489
       },
@@ -37376,7 +37376,7 @@
         "title": "Sunglasses",
         "handle": "sunglasses",
         "legacy_id": "373525872894",
-        "total_qty": 16649,
+        "total_qty": 16647,
         "sku_count": 1506,
         "product_count": 1506
       },
@@ -37448,7 +37448,7 @@
         "title": "Unisex Sunglasses",
         "handle": "unisex-sunglasses",
         "legacy_id": "410150011134",
-        "total_qty": 3154,
+        "total_qty": 3152,
         "sku_count": 235,
         "product_count": 235
       },
@@ -37456,7 +37456,7 @@
         "title": "NIKE",
         "handle": "nike",
         "legacy_id": "391775125758",
-        "total_qty": 724,
+        "total_qty": 722,
         "sku_count": 122,
         "product_count": 122
       },
@@ -37504,7 +37504,7 @@
         "title": "KATE SPADE",
         "handle": "kate-spade",
         "legacy_id": "391774634238",
-        "total_qty": 1033,
+        "total_qty": 1032,
         "sku_count": 161,
         "product_count": 161
       },
@@ -37600,7 +37600,7 @@
         "title": "KARL LAGERFELD",
         "handle": "karl-lagerfeld",
         "legacy_id": "422907576574",
-        "total_qty": 324,
+        "total_qty": 323,
         "sku_count": 43,
         "product_count": 43
       },
@@ -37720,7 +37720,7 @@
         "title": "CALVIN KLEIN",
         "handle": "calvin-klein",
         "legacy_id": "393476997374",
-        "total_qty": 995,
+        "total_qty": 994,
         "sku_count": 111,
         "product_count": 111
       },
@@ -37896,9 +37896,9 @@
         "title": "New Arrivals",
         "handle": "new-arrivals",
         "legacy_id": "407946952958",
-        "total_qty": 1980,
-        "sku_count": 348,
-        "product_count": 348
+        "total_qty": 1674,
+        "sku_count": 316,
+        "product_count": 316
       },
       "gid://shopify/Collection/474031259902": {
         "title": "QUIKSILVER",
@@ -38032,7 +38032,7 @@
         "title": "PRODESIGN",
         "handle": "prodesign",
         "legacy_id": "478388125950",
-        "total_qty": 692,
+        "total_qty": 691,
         "sku_count": 101,
         "product_count": 101
       },
@@ -38224,7 +38224,7 @@
         "title": "CUTLER AND GROSS",
         "handle": "cutler-and-gross",
         "legacy_id": "512308904190",
-        "total_qty": 1206,
+        "total_qty": 1204,
         "sku_count": 59,
         "product_count": 59
       },
@@ -71992,7 +71992,7 @@
         "sku": "CK-CK24515-438-52"
       },
       "gid://shopify/ProductVariant/47609149260030": {
-        "qty": 2,
+        "qty": 1,
         "product_title": "CK24517-227-52",
         "sku": "CK-CK24517-227-52"
       },
@@ -82212,7 +82212,7 @@
         "sku": "KS-EMELYN-LHF-52"
       },
       "gid://shopify/ProductVariant/48121213976830": {
-        "qty": 3,
+        "qty": 2,
         "product_title": "EMMALEE-35J-49",
         "sku": "KS-EMMALEE-35J-49"
       },
@@ -91872,7 +91872,7 @@
         "sku": "PD-CUT-3-5512-48"
       },
       "gid://shopify/ProductVariant/48913521934590": {
-        "qty": 9,
+        "qty": 8,
         "product_title": "CUT-3-6415-48",
         "sku": "PD-CUT-3-6415-48"
       },
@@ -94892,7 +94892,7 @@
         "sku": "COLUMBIA-C8055-N-002-56"
       },
       "gid://shopify/ProductVariant/67641437749502": {
-        "qty": 6,
+        "qty": 5,
         "product_title": "KL357-N-041-56",
         "sku": "KL-KL357-N-041-56"
       },
@@ -95362,7 +95362,7 @@
         "sku": "CG-CGSN-1335-02"
       },
       "gid://shopify/ProductVariant/67667223085310": {
-        "qty": 7,
+        "qty": 6,
         "product_title": "CGSN-1335-51-04",
         "sku": "CG-CGSN-1335-04"
       },
@@ -95377,7 +95377,7 @@
         "sku": "CG-CGSN-1339-03"
       },
       "gid://shopify/ProductVariant/67667223281918": {
-        "qty": 2,
+        "qty": 1,
         "product_title": "CGSN-1340-55-04",
         "sku": "CG-CGSN-1340-04"
       },
@@ -97662,7 +97662,7 @@
         "sku": "NIKE-4317-076-57"
       },
       "gid://shopify/ProductVariant/68257934999806": {
-        "qty": 4,
+        "qty": 3,
         "product_title": "6066-N-001-56",
         "sku": "NIKE-6066-N-001-56"
       },
@@ -97782,7 +97782,7 @@
         "sku": "NIKE-7182-317-51"
       },
       "gid://shopify/ProductVariant/68257938997502": {
-        "qty": 7,
+        "qty": 6,
         "product_title": "7242-N-001-53",
         "sku": "NIKE-7242-N-001-53"
       },
