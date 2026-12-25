@@ -37226,13 +37226,13 @@
     }
   },
   "current": {
-    "updated_at": "2026-12-25T14:48:13.858985+00:00",
+    "updated_at": "2026-12-25T20:20:52.292987+00:00",
     "collections": {
       "gid://shopify/Collection/391862550782": {
         "title": "Best selling products",
         "handle": "best-selling-collection",
         "legacy_id": "391862550782",
-        "total_qty": 84448,
+        "total_qty": 84439,
         "sku_count": 12407,
         "product_count": 12407
       },
@@ -37240,9 +37240,9 @@
         "title": "Men's Eyeglasses",
         "handle": "mens-eyeglasses",
         "legacy_id": "410150142206",
-        "total_qty": 84448,
-        "sku_count": 5103,
-        "product_count": 5103
+        "total_qty": 84439,
+        "sku_count": 5101,
+        "product_count": 5101
       },
       "gid://shopify/Collection/454431047934": {
         "title": "Unisex",
@@ -37264,7 +37264,7 @@
         "title": "Eyeglasses",
         "handle": "eyeglasses",
         "legacy_id": "373525971198",
-        "total_qty": 58413,
+        "total_qty": 58412,
         "sku_count": 2476,
         "product_count": 2476
       },
@@ -37280,15 +37280,15 @@
         "title": "ALL",
         "handle": "all",
         "legacy_id": "391850787070",
-        "total_qty": 84448,
-        "sku_count": 3987,
-        "product_count": 3987
+        "total_qty": 84439,
+        "sku_count": 3985,
+        "product_count": 3985
       },
       "gid://shopify/Collection/391862518014": {
         "title": "New products",
         "handle": "new-collection",
         "legacy_id": "391862518014",
-        "total_qty": 84053,
+        "total_qty": 84046,
         "sku_count": 3592,
         "product_count": 3592
       },
@@ -37312,9 +37312,9 @@
         "title": "Luxury Brands",
         "handle": "luxury-brands",
         "legacy_id": "472161255678",
-        "total_qty": 3348,
-        "sku_count": 483,
-        "product_count": 483
+        "total_qty": 3342,
+        "sku_count": 481,
+        "product_count": 481
       },
       "gid://shopify/Collection/391854031102": {
         "title": "Women's",
@@ -37336,7 +37336,7 @@
         "title": "GUCCI",
         "handle": "gucci",
         "legacy_id": "421341364478",
-        "total_qty": 463,
+        "total_qty": 462,
         "sku_count": 320,
         "product_count": 320
       },
@@ -37376,9 +37376,9 @@
         "title": "Sunglasses",
         "handle": "sunglasses",
         "legacy_id": "373525872894",
-        "total_qty": 16600,
-        "sku_count": 1505,
-        "product_count": 1505
+        "total_qty": 16592,
+        "sku_count": 1503,
+        "product_count": 1503
       },
       "gid://shopify/Collection/391775912190": {
         "title": "TOMMY HILFIGER",
@@ -37392,9 +37392,9 @@
         "title": "Men's Sunglasses",
         "handle": "mens-sunglasses",
         "legacy_id": "410150076670",
-        "total_qty": 4576,
-        "sku_count": 524,
-        "product_count": 524
+        "total_qty": 4573,
+        "sku_count": 523,
+        "product_count": 523
       },
       "gid://shopify/Collection/391774109950": {
         "title": "DRAGON",
@@ -37416,17 +37416,17 @@
         "title": "SALVATORE FERRAGAMO",
         "handle": "salvatore-ferragamo",
         "legacy_id": "391775715582",
-        "total_qty": 491,
-        "sku_count": 50,
-        "product_count": 50
+        "total_qty": 488,
+        "sku_count": 48,
+        "product_count": 48
       },
       "gid://shopify/Collection/410149978366": {
         "title": "Women's Sunglasses",
         "handle": "womens-sunglasses",
         "legacy_id": "410149978366",
-        "total_qty": 8904,
-        "sku_count": 746,
-        "product_count": 746
+        "total_qty": 8899,
+        "sku_count": 745,
+        "product_count": 745
       },
       "gid://shopify/Collection/391853998334": {
         "title": "Men's",
@@ -37456,7 +37456,7 @@
         "title": "NIKE",
         "handle": "nike",
         "legacy_id": "391775125758",
-        "total_qty": 713,
+        "total_qty": 712,
         "sku_count": 122,
         "product_count": 122
       },
@@ -37608,7 +37608,7 @@
         "title": "Gucci",
         "handle": "gucci-1",
         "legacy_id": "407282450686",
-        "total_qty": 463,
+        "total_qty": 462,
         "sku_count": 94,
         "product_count": 94
       },
@@ -38088,7 +38088,7 @@
         "title": "CELINE",
         "handle": "celine",
         "legacy_id": "483191193854",
-        "total_qty": 324,
+        "total_qty": 323,
         "sku_count": 50,
         "product_count": 50
       },
@@ -38128,7 +38128,7 @@
         "title": "ANNA-KARIN KARLSSON",
         "handle": "anna-karin-karlsson",
         "legacy_id": "485871059198",
-        "total_qty": 890,
+        "total_qty": 889,
         "sku_count": 15,
         "product_count": 15
       },
@@ -38176,7 +38176,7 @@
         "title": "ANN TAYLOR",
         "handle": "ann-taylor",
         "legacy_id": "491219091710",
-        "total_qty": 100,
+        "total_qty": 99,
         "sku_count": 10,
         "product_count": 10
       },
@@ -38232,7 +38232,7 @@
         "title": "LOEWE",
         "handle": "loewe",
         "legacy_id": "512782860542",
-        "total_qty": 46,
+        "total_qty": 45,
         "sku_count": 5,
         "product_count": 5
       },
@@ -81697,7 +81697,7 @@
         "sku": "SF-SF1027S-214"
       },
       "gid://shopify/ProductVariant/48094648238334": {
-        "qty": 1,
+        "qty": 0,
         "product_title": "SF1027S-315",
         "sku": "SF-SF1027S-315"
       },
@@ -81857,7 +81857,7 @@
         "sku": "SF-SF958S-001"
       },
       "gid://shopify/ProductVariant/48112739287294": {
-        "qty": 1,
+        "qty": 0,
         "product_title": "SF960S-001",
         "sku": "SF-SF960S-001"
       },
@@ -87597,7 +87597,7 @@
         "sku": "AKK-LUCKY-GOES-TO-VEGAS-LEOPARD"
       },
       "gid://shopify/ProductVariant/48406939664638": {
-        "qty": 9,
+        "qty": 8,
         "product_title": "MOTHER-BEEP-BLACK CRYSTAL",
         "sku": "AKK-MOTHER-BEEP-BLACK CRYSTAL"
       },
@@ -93302,7 +93302,7 @@
         "sku": "QUAY-NO-NS-2922-TRT/BRN"
       },
       "gid://shopify/ProductVariant/48983155179774": {
-        "qty": 9,
+        "qty": 8,
         "product_title": "ATP921-C02",
         "sku": "AT-ATP921-C02"
       },
@@ -95637,7 +95637,7 @@
         "sku": "CG-CGSN-9926-A5"
       },
       "gid://shopify/ProductVariant/67683062776062": {
-        "qty": 10,
+        "qty": 9,
         "product_title": "CL40333U 5201A",
         "sku": "CELINE-CL40333U-01A"
       },
@@ -95657,7 +95657,7 @@
         "sku": "FENDI-FE40205F-01A"
       },
       "gid://shopify/ProductVariant/67683063136510": {
-        "qty": 10,
+        "qty": 9,
         "product_title": "LW40064U 5601Y",
         "sku": "LOEWE-LW40064U-01Y"
       },
@@ -97837,7 +97837,7 @@
         "sku": "NIKE-7310-021-52"
       },
       "gid://shopify/ProductVariant/68257940242686": {
-        "qty": 4,
+        "qty": 3,
         "product_title": "7402-411-56",
         "sku": "NIKE-7402-411-56"
       },
@@ -98027,7 +98027,7 @@
         "sku": "SF-SF1068S-240"
       },
       "gid://shopify/ProductVariant/68257944174846": {
-        "qty": 13,
+        "qty": 12,
         "product_title": "SF2033S-019",
         "sku": "SF-SF2033S-019"
       },
@@ -98432,7 +98432,7 @@
         "sku": "GUCCI-GG1854S-002"
       },
       "gid://shopify/ProductVariant/68365350535422": {
-        "qty": 7,
+        "qty": 6,
         "product_title": "GG1872SK-004",
         "sku": "GUCCI-GG1872SK-004"
       },
