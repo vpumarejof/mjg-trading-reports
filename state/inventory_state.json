@@ -37226,13 +37226,13 @@
     }
   },
   "current": {
-    "updated_at": "2026-12-25T07:15:10.293750+00:00",
+    "updated_at": "2026-12-25T14:48:13.858985+00:00",
     "collections": {
       "gid://shopify/Collection/391862550782": {
         "title": "Best selling products",
         "handle": "best-selling-collection",
         "legacy_id": "391862550782",
-        "total_qty": 84455,
+        "total_qty": 84448,
         "sku_count": 12407,
         "product_count": 12407
       },
@@ -37240,7 +37240,7 @@
         "title": "Men's Eyeglasses",
         "handle": "mens-eyeglasses",
         "legacy_id": "410150142206",
-        "total_qty": 84455,
+        "total_qty": 84448,
         "sku_count": 5103,
         "product_count": 5103
       },
@@ -37264,7 +37264,7 @@
         "title": "Eyeglasses",
         "handle": "eyeglasses",
         "legacy_id": "373525971198",
-        "total_qty": 58419,
+        "total_qty": 58413,
         "sku_count": 2476,
         "product_count": 2476
       },
@@ -37280,7 +37280,7 @@
         "title": "ALL",
         "handle": "all",
         "legacy_id": "391850787070",
-        "total_qty": 84455,
+        "total_qty": 84448,
         "sku_count": 3987,
         "product_count": 3987
       },
@@ -37288,15 +37288,15 @@
         "title": "New products",
         "handle": "new-collection",
         "legacy_id": "391862518014",
-        "total_qty": 84061,
-        "sku_count": 3593,
-        "product_count": 3593
+        "total_qty": 84053,
+        "sku_count": 3592,
+        "product_count": 3592
       },
       "gid://shopify/Collection/410149912830": {
         "title": "Women's Eyeglasses",
         "handle": "womens-eyeglasses-1",
         "legacy_id": "410149912830",
-        "total_qty": 11360,
+        "total_qty": 11359,
         "sku_count": 1061,
         "product_count": 1061
       },
@@ -37304,7 +37304,7 @@
         "title": "Women's Eyeglasses",
         "handle": "womens-eyeglasses",
         "legacy_id": "410151354622",
-        "total_qty": 11360,
+        "total_qty": 11359,
         "sku_count": 1061,
         "product_count": 1061
       },
@@ -37312,7 +37312,7 @@
         "title": "Luxury Brands",
         "handle": "luxury-brands",
         "legacy_id": "472161255678",
-        "total_qty": 3349,
+        "total_qty": 3348,
         "sku_count": 483,
         "product_count": 483
       },
@@ -37376,7 +37376,7 @@
         "title": "Sunglasses",
         "handle": "sunglasses",
         "legacy_id": "373525872894",
-        "total_qty": 16601,
+        "total_qty": 16600,
         "sku_count": 1505,
         "product_count": 1505
       },
@@ -37424,7 +37424,7 @@
         "title": "Women's Sunglasses",
         "handle": "womens-sunglasses",
         "legacy_id": "410149978366",
-        "total_qty": 8905,
+        "total_qty": 8904,
         "sku_count": 746,
         "product_count": 746
       },
@@ -37792,7 +37792,7 @@
         "title": "DIOR",
         "handle": "dior",
         "legacy_id": "391774077182",
-        "total_qty": 240,
+        "total_qty": 239,
         "sku_count": 54,
         "product_count": 54
       },
@@ -37984,7 +37984,7 @@
         "title": "FACE A FACE",
         "handle": "face-a-face",
         "legacy_id": "475759968510",
-        "total_qty": 2006,
+        "total_qty": 2001,
         "sku_count": 249,
         "product_count": 249
       },
@@ -38224,7 +38224,7 @@
         "title": "CUTLER AND GROSS",
         "handle": "cutler-and-gross",
         "legacy_id": "512308904190",
-        "total_qty": 1203,
+        "total_qty": 1202,
         "sku_count": 59,
         "product_count": 59
       },
@@ -76052,7 +76052,7 @@
         "sku": "FF-ARMAN-1-100-54"
       },
       "gid://shopify/ProductVariant/47761817174270": {
-        "qty": 3,
+        "qty": 2,
         "product_title": "ARMAN-1-167-54",
         "sku": "FF-ARMAN-1-167-54"
       },
@@ -92262,12 +92262,12 @@
         "sku": "FF-DJUNE-2-3782-50"
       },
       "gid://shopify/ProductVariant/48932967678206": {
-        "qty": 7,
+        "qty": 6,
         "product_title": "ECHOS-1-1107-51",
         "sku": "FF-ECHOS-1-1107-51"
       },
       "gid://shopify/ProductVariant/48932967710974": {
-        "qty": 7,
+        "qty": 6,
         "product_title": "ECHOS-1-6204-51",
         "sku": "FF-ECHOS-1-6204-51"
       },
@@ -92282,7 +92282,7 @@
         "sku": "FF-FRANK-1-0427-51"
       },
       "gid://shopify/ProductVariant/48932967907582": {
-        "qty": 6,
+        "qty": 5,
         "product_title": "FRANK-2-1902-53",
         "sku": "FF-FRANK-2-1902-53"
       },
@@ -92352,7 +92352,7 @@
         "sku": "FF-JAMES-1-3224-53"
       },
       "gid://shopify/ProductVariant/48932969218302": {
-        "qty": 7,
+        "qty": 6,
         "product_title": "JAMES-2-1088-57",
         "sku": "FF-JAMES-2-1088-57"
       },
@@ -95617,7 +95617,7 @@
         "sku": "CG-CGSN-9101-04"
       },
       "gid://shopify/ProductVariant/67667226951934": {
-        "qty": 2,
+        "qty": 1,
         "product_title": "CGSN-9126-48-A9",
         "sku": "CG-CGSN-9126-A9"
       },
@@ -96317,7 +96317,7 @@
         "sku": "DIOR-CD50113I-052-55"
       },
       "gid://shopify/ProductVariant/67989129298174": {
-        "qty": 5,
+        "qty": 4,
         "product_title": "MINI CD O B6I 3500",
         "sku": "DIOR-CD50113I-069-55"
       },
