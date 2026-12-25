@@ -37226,13 +37226,13 @@
     }
   },
   "current": {
-    "updated_at": "2026-12-24T20:45:55.418770+00:00",
+    "updated_at": "2026-12-25T00:51:13.406875+00:00",
     "collections": {
       "gid://shopify/Collection/391862550782": {
         "title": "Best selling products",
         "handle": "best-selling-collection",
         "legacy_id": "391862550782",
-        "total_qty": 84514,
+        "total_qty": 84505,
         "sku_count": 12407,
         "product_count": 12407
       },
@@ -37240,7 +37240,7 @@
         "title": "Men's Eyeglasses",
         "handle": "mens-eyeglasses",
         "legacy_id": "410150142206",
-        "total_qty": 84514,
+        "total_qty": 84505,
         "sku_count": 5104,
         "product_count": 5104
       },
@@ -37256,7 +37256,7 @@
         "title": "Havana",
         "handle": "havana",
         "legacy_id": "454449725694",
-        "total_qty": 1327,
+        "total_qty": 1323,
         "sku_count": 976,
         "product_count": 976
       },
@@ -37264,7 +37264,7 @@
         "title": "Eyeglasses",
         "handle": "eyeglasses",
         "legacy_id": "373525971198",
-        "total_qty": 58457,
+        "total_qty": 58454,
         "sku_count": 2478,
         "product_count": 2478
       },
@@ -37280,7 +37280,7 @@
         "title": "ALL",
         "handle": "all",
         "legacy_id": "391850787070",
-        "total_qty": 84514,
+        "total_qty": 84505,
         "sku_count": 3989,
         "product_count": 3989
       },
@@ -37288,15 +37288,15 @@
         "title": "New products",
         "handle": "new-collection",
         "legacy_id": "391862518014",
-        "total_qty": 84121,
-        "sku_count": 3596,
-        "product_count": 3596
+        "total_qty": 84110,
+        "sku_count": 3594,
+        "product_count": 3594
       },
       "gid://shopify/Collection/410149912830": {
         "title": "Women's Eyeglasses",
         "handle": "womens-eyeglasses-1",
         "legacy_id": "410149912830",
-        "total_qty": 11377,
+        "total_qty": 11374,
         "sku_count": 1062,
         "product_count": 1062
       },
@@ -37304,7 +37304,7 @@
         "title": "Women's Eyeglasses",
         "handle": "womens-eyeglasses",
         "legacy_id": "410151354622",
-        "total_qty": 11377,
+        "total_qty": 11374,
         "sku_count": 1062,
         "product_count": 1062
       },
@@ -37312,7 +37312,7 @@
         "title": "Luxury Brands",
         "handle": "luxury-brands",
         "legacy_id": "472161255678",
-        "total_qty": 3365,
+        "total_qty": 3357,
         "sku_count": 483,
         "product_count": 483
       },
@@ -37336,7 +37336,7 @@
         "title": "GUCCI",
         "handle": "gucci",
         "legacy_id": "421341364478",
-        "total_qty": 466,
+        "total_qty": 465,
         "sku_count": 320,
         "product_count": 320
       },
@@ -37376,7 +37376,7 @@
         "title": "Sunglasses",
         "handle": "sunglasses",
         "legacy_id": "373525872894",
-        "total_qty": 16622,
+        "total_qty": 16616,
         "sku_count": 1505,
         "product_count": 1505
       },
@@ -37392,7 +37392,7 @@
         "title": "Men's Sunglasses",
         "handle": "mens-sunglasses",
         "legacy_id": "410150076670",
-        "total_qty": 4582,
+        "total_qty": 4579,
         "sku_count": 524,
         "product_count": 524
       },
@@ -37424,7 +37424,7 @@
         "title": "Women's Sunglasses",
         "handle": "womens-sunglasses",
         "legacy_id": "410149978366",
-        "total_qty": 8917,
+        "total_qty": 8914,
         "sku_count": 746,
         "product_count": 746
       },
@@ -37504,7 +37504,7 @@
         "title": "KATE SPADE",
         "handle": "kate-spade",
         "legacy_id": "391774634238",
-        "total_qty": 1027,
+        "total_qty": 1026,
         "sku_count": 161,
         "product_count": 161
       },
@@ -37608,7 +37608,7 @@
         "title": "Gucci",
         "handle": "gucci-1",
         "legacy_id": "407282450686",
-        "total_qty": 466,
+        "total_qty": 465,
         "sku_count": 94,
         "product_count": 94
       },
@@ -38088,7 +38088,7 @@
         "title": "CELINE",
         "handle": "celine",
         "legacy_id": "483191193854",
-        "total_qty": 325,
+        "total_qty": 324,
         "sku_count": 50,
         "product_count": 50
       },
@@ -38136,9 +38136,9 @@
         "title": "TIFFANY & CO",
         "handle": "tiffany-co",
         "legacy_id": "483397370110",
-        "total_qty": 103,
-        "sku_count": 25,
-        "product_count": 25
+        "total_qty": 101,
+        "sku_count": 24,
+        "product_count": 24
       },
       "gid://shopify/Collection/487431995646": {
         "title": "CANADA GOOSE",
@@ -38248,7 +38248,7 @@
         "title": "TOM FORD",
         "handle": "tom-ford",
         "legacy_id": "411443233022",
-        "total_qty": 142,
+        "total_qty": 137,
         "sku_count": 27,
         "product_count": 27
       },
@@ -84362,7 +84362,7 @@
         "sku": "GUCCI-GG1448O-003-56"
       },
       "gid://shopify/ProductVariant/48288332677374": {
-        "qty": 7,
+        "qty": 6,
         "product_title": "GG1450O-002-53",
         "sku": "GUCCI-GG1450O-002-53"
       },
@@ -91182,7 +91182,7 @@
         "sku": "CELINE-CL40233I-53W"
       },
       "gid://shopify/ProductVariant/48772223533310": {
-        "qty": 15,
+        "qty": 14,
         "product_title": "CL40235U 5401A",
         "sku": "CELINE-CL40235U-01A"
       },
@@ -94722,7 +94722,7 @@
         "sku": "TF-TF2217-8015-53"
       },
       "gid://shopify/ProductVariant/67613649895678": {
-        "qty": 2,
+        "qty": 1,
         "product_title": "TF2220BF-800252",
         "sku": "TF-TF2220BF-8002-52"
       },
@@ -96602,7 +96602,7 @@
         "sku": "KS-JENELL-807-51"
       },
       "gid://shopify/ProductVariant/68015676129534": {
-        "qty": 2,
+        "qty": 1,
         "product_title": "JERI/US-807-50",
         "sku": "KS-JERI/US-807-50"
       },
@@ -98247,7 +98247,7 @@
         "sku": "TF-FT1304-5301N"
       },
       "gid://shopify/ProductVariant/68353702134014": {
-        "qty": 6,
+        "qty": 5,
         "product_title": "FT1304-5352A",
         "sku": "TF-FT1304-5352A"
       },
@@ -98257,7 +98257,7 @@
         "sku": "TF-FT1304-5353E"
       },
       "gid://shopify/ProductVariant/68353702527230": {
-        "qty": 7,
+        "qty": 6,
         "product_title": "FT1306-5801A",
         "sku": "TF-FT1306-5801A"
       },
@@ -98267,12 +98267,12 @@
         "sku": "TF-FT1309-0008A"
       },
       "gid://shopify/ProductVariant/68353702920446": {
-        "qty": 7,
+        "qty": 6,
         "product_title": "FT1314-5101A",
         "sku": "TF-FT1314-5101A"
       },
       "gid://shopify/ProductVariant/68353703117054": {
-        "qty": 4,
+        "qty": 3,
         "product_title": "FT1314-5153N",
         "sku": "TF-FT1314-5153N"
       },
@@ -98312,7 +98312,7 @@
         "sku": "TF-FT1336-6163J"
       },
       "gid://shopify/ProductVariant/68353704984830": {
-        "qty": 4,
+        "qty": 3,
         "product_title": "FT1337-5353N",
         "sku": "TF-FT1337-5353N"
       },
