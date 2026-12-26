@@ -37226,13 +37226,13 @@
     }
   },
   "current": {
-    "updated_at": "2026-12-25T20:20:52.292987+00:00",
+    "updated_at": "2026-12-26T00:22:12.941787+00:00",
     "collections": {
       "gid://shopify/Collection/391862550782": {
         "title": "Best selling products",
         "handle": "best-selling-collection",
         "legacy_id": "391862550782",
-        "total_qty": 84439,
+        "total_qty": 84433,
         "sku_count": 12407,
         "product_count": 12407
       },
@@ -37240,7 +37240,7 @@
         "title": "Men's Eyeglasses",
         "handle": "mens-eyeglasses",
         "legacy_id": "410150142206",
-        "total_qty": 84439,
+        "total_qty": 84433,
         "sku_count": 5101,
         "product_count": 5101
       },
@@ -37264,7 +37264,7 @@
         "title": "Eyeglasses",
         "handle": "eyeglasses",
         "legacy_id": "373525971198",
-        "total_qty": 58412,
+        "total_qty": 58411,
         "sku_count": 2476,
         "product_count": 2476
       },
@@ -37280,7 +37280,7 @@
         "title": "ALL",
         "handle": "all",
         "legacy_id": "391850787070",
-        "total_qty": 84439,
+        "total_qty": 84433,
         "sku_count": 3985,
         "product_count": 3985
       },
@@ -37288,7 +37288,7 @@
         "title": "New products",
         "handle": "new-collection",
         "legacy_id": "391862518014",
-        "total_qty": 84046,
+        "total_qty": 84040,
         "sku_count": 3592,
         "product_count": 3592
       },
@@ -37376,7 +37376,7 @@
         "title": "Sunglasses",
         "handle": "sunglasses",
         "legacy_id": "373525872894",
-        "total_qty": 16592,
+        "total_qty": 16587,
         "sku_count": 1503,
         "product_count": 1503
       },
@@ -37392,7 +37392,7 @@
         "title": "Men's Sunglasses",
         "handle": "mens-sunglasses",
         "legacy_id": "410150076670",
-        "total_qty": 4573,
+        "total_qty": 4572,
         "sku_count": 523,
         "product_count": 523
       },
@@ -37424,7 +37424,7 @@
         "title": "Women's Sunglasses",
         "handle": "womens-sunglasses",
         "legacy_id": "410149978366",
-        "total_qty": 8899,
+        "total_qty": 8895,
         "sku_count": 745,
         "product_count": 745
       },
@@ -37504,7 +37504,7 @@
         "title": "KATE SPADE",
         "handle": "kate-spade",
         "legacy_id": "391774634238",
-        "total_qty": 1026,
+        "total_qty": 1024,
         "sku_count": 161,
         "product_count": 161
       },
@@ -37840,7 +37840,7 @@
         "title": "DKNY",
         "handle": "dkny",
         "legacy_id": "395943870718",
-        "total_qty": 535,
+        "total_qty": 534,
         "sku_count": 82,
         "product_count": 82
       },
@@ -37984,7 +37984,7 @@
         "title": "FACE A FACE",
         "handle": "face-a-face",
         "legacy_id": "475759968510",
-        "total_qty": 2001,
+        "total_qty": 2000,
         "sku_count": 249,
         "product_count": 249
       },
@@ -38224,7 +38224,7 @@
         "title": "CUTLER AND GROSS",
         "handle": "cutler-and-gross",
         "legacy_id": "512308904190",
-        "total_qty": 1202,
+        "total_qty": 1200,
         "sku_count": 59,
         "product_count": 59
       },
@@ -71002,7 +71002,7 @@
         "sku": "ELASTA-E-7251-TUI-55"
       },
       "gid://shopify/ProductVariant/47577490096382": {
-        "qty": 14,
+        "qty": 12,
         "product_title": "ALIJAH/G/S/US-807/9O",
         "sku": "KS-ALIJAH/G/S/US-807/9O"
       },
@@ -80507,7 +80507,7 @@
         "sku": "FF-BLANK-2-1008"
       },
       "gid://shopify/ProductVariant/48035786129662": {
-        "qty": 21,
+        "qty": 20,
         "product_title": "BLANK-2-1199",
         "sku": "FF-BLANK-2-1199"
       },
@@ -94062,7 +94062,7 @@
         "sku": "DKNY-DK5068-400-52"
       },
       "gid://shopify/ProductVariant/67613230530814": {
-        "qty": 5,
+        "qty": 4,
         "product_title": "DK5068-N-001-52",
         "sku": "DKNY-DK5068-N-001-52"
       },
@@ -95482,7 +95482,7 @@
         "sku": "CG-CGSN-1363-02"
       },
       "gid://shopify/ProductVariant/67667225215230": {
-        "qty": 27,
+        "qty": 26,
         "product_title": "CGSN-1367-55-01",
         "sku": "CG-CGSN-1367-01"
       },
@@ -95632,7 +95632,7 @@
         "sku": "CG-CGSN-9797-A8"
       },
       "gid://shopify/ProductVariant/67667227148542": {
-        "qty": 39,
+        "qty": 38,
         "product_title": "CGSN-9926-50-A5",
         "sku": "CG-CGSN-9926-A5"
       },
