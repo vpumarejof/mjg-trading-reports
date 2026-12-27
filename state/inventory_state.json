@@ -37226,13 +37226,13 @@
     }
   },
   "current": {
-    "updated_at": "2026-12-27T14:48:14.470897+00:00",
+    "updated_at": "2026-12-27T19:20:01.879636+00:00",
     "collections": {
       "gid://shopify/Collection/391862550782": {
         "title": "Best selling products",
         "handle": "best-selling-collection",
         "legacy_id": "391862550782",
-        "total_qty": 84361,
+        "total_qty": 84358,
         "sku_count": 12407,
         "product_count": 12407
       },
@@ -37240,7 +37240,7 @@
         "title": "Men's Eyeglasses",
         "handle": "mens-eyeglasses",
         "legacy_id": "410150142206",
-        "total_qty": 84361,
+        "total_qty": 84358,
         "sku_count": 5099,
         "product_count": 5099
       },
@@ -37264,7 +37264,7 @@
         "title": "Eyeglasses",
         "handle": "eyeglasses",
         "legacy_id": "373525971198",
-        "total_qty": 58387,
+        "total_qty": 58386,
         "sku_count": 2476,
         "product_count": 2476
       },
@@ -37280,7 +37280,7 @@
         "title": "ALL",
         "handle": "all",
         "legacy_id": "391850787070",
-        "total_qty": 84361,
+        "total_qty": 84358,
         "sku_count": 3983,
         "product_count": 3983
       },
@@ -37288,7 +37288,7 @@
         "title": "New products",
         "handle": "new-collection",
         "legacy_id": "391862518014",
-        "total_qty": 83968,
+        "total_qty": 83965,
         "sku_count": 3590,
         "product_count": 3590
       },
@@ -37312,7 +37312,7 @@
         "title": "Luxury Brands",
         "handle": "luxury-brands",
         "legacy_id": "472161255678",
-        "total_qty": 3322,
+        "total_qty": 3321,
         "sku_count": 480,
         "product_count": 480
       },
@@ -37376,7 +37376,7 @@
         "title": "Sunglasses",
         "handle": "sunglasses",
         "legacy_id": "373525872894",
-        "total_qty": 16539,
+        "total_qty": 16537,
         "sku_count": 1501,
         "product_count": 1501
       },
@@ -37392,7 +37392,7 @@
         "title": "Men's Sunglasses",
         "handle": "mens-sunglasses",
         "legacy_id": "410150076670",
-        "total_qty": 4551,
+        "total_qty": 4550,
         "sku_count": 523,
         "product_count": 523
       },
@@ -37416,7 +37416,7 @@
         "title": "SALVATORE FERRAGAMO",
         "handle": "salvatore-ferragamo",
         "legacy_id": "391775715582",
-        "total_qty": 486,
+        "total_qty": 485,
         "sku_count": 48,
         "product_count": 48
       },
@@ -37424,7 +37424,7 @@
         "title": "Women's Sunglasses",
         "handle": "womens-sunglasses",
         "legacy_id": "410149978366",
-        "total_qty": 8875,
+        "total_qty": 8874,
         "sku_count": 743,
         "product_count": 743
       },
@@ -38016,7 +38016,7 @@
         "title": "COLUMBIA",
         "handle": "columbia",
         "legacy_id": "395943805182",
-        "total_qty": 466,
+        "total_qty": 465,
         "sku_count": 81,
         "product_count": 81
       },
@@ -38176,7 +38176,7 @@
         "title": "ANN TAYLOR",
         "handle": "ann-taylor",
         "legacy_id": "491219091710",
-        "total_qty": 99,
+        "total_qty": 98,
         "sku_count": 10,
         "product_count": 10
       },
@@ -60862,7 +60862,7 @@
         "sku": "SF-SF2952N-261-53"
       },
       "gid://shopify/ProductVariant/47027374358782": {
-        "qty": 3,
+        "qty": 2,
         "product_title": "SF2984-613-53",
         "sku": "SF-SF2984-613-53"
       },
@@ -81577,7 +81577,7 @@
         "sku": "COLUMBIA-C571SP-N-004"
       },
       "gid://shopify/ProductVariant/48094646665470": {
-        "qty": 6,
+        "qty": 5,
         "product_title": "FAIRBANKS-020",
         "sku": "COLUMBIA-C571SP-N-020"
       },
@@ -93332,7 +93332,7 @@
         "sku": "AT-ATP929-C03"
       },
       "gid://shopify/ProductVariant/48983155376382": {
-        "qty": 5,
+        "qty": 4,
         "product_title": "ATP930-C01",
         "sku": "AT-ATP930-C01"
       },
