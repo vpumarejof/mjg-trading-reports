@@ -37226,13 +37226,13 @@
     }
   },
   "current": {
-    "updated_at": "2026-12-27T07:39:15.740821+00:00",
+    "updated_at": "2026-12-27T14:48:14.470897+00:00",
     "collections": {
       "gid://shopify/Collection/391862550782": {
         "title": "Best selling products",
         "handle": "best-selling-collection",
         "legacy_id": "391862550782",
-        "total_qty": 84367,
+        "total_qty": 84361,
         "sku_count": 12407,
         "product_count": 12407
       },
@@ -37240,7 +37240,7 @@
         "title": "Men's Eyeglasses",
         "handle": "mens-eyeglasses",
         "legacy_id": "410150142206",
-        "total_qty": 84367,
+        "total_qty": 84361,
         "sku_count": 5099,
         "product_count": 5099
       },
@@ -37248,7 +37248,7 @@
         "title": "Unisex",
         "handle": "unisex",
         "legacy_id": "454431047934",
-        "total_qty": 21940,
+        "total_qty": 21939,
         "sku_count": 2688,
         "product_count": 2688
       },
@@ -37264,7 +37264,7 @@
         "title": "Eyeglasses",
         "handle": "eyeglasses",
         "legacy_id": "373525971198",
-        "total_qty": 58390,
+        "total_qty": 58387,
         "sku_count": 2476,
         "product_count": 2476
       },
@@ -37280,7 +37280,7 @@
         "title": "ALL",
         "handle": "all",
         "legacy_id": "391850787070",
-        "total_qty": 84367,
+        "total_qty": 84361,
         "sku_count": 3983,
         "product_count": 3983
       },
@@ -37288,7 +37288,7 @@
         "title": "New products",
         "handle": "new-collection",
         "legacy_id": "391862518014",
-        "total_qty": 83974,
+        "total_qty": 83968,
         "sku_count": 3590,
         "product_count": 3590
       },
@@ -37296,7 +37296,7 @@
         "title": "Women's Eyeglasses",
         "handle": "womens-eyeglasses-1",
         "legacy_id": "410149912830",
-        "total_qty": 11345,
+        "total_qty": 11343,
         "sku_count": 1061,
         "product_count": 1061
       },
@@ -37304,7 +37304,7 @@
         "title": "Women's Eyeglasses",
         "handle": "womens-eyeglasses",
         "legacy_id": "410151354622",
-        "total_qty": 11345,
+        "total_qty": 11343,
         "sku_count": 1061,
         "product_count": 1061
       },
@@ -37312,7 +37312,7 @@
         "title": "Luxury Brands",
         "handle": "luxury-brands",
         "legacy_id": "472161255678",
-        "total_qty": 3323,
+        "total_qty": 3322,
         "sku_count": 480,
         "product_count": 480
       },
@@ -37376,7 +37376,7 @@
         "title": "Sunglasses",
         "handle": "sunglasses",
         "legacy_id": "373525872894",
-        "total_qty": 16542,
+        "total_qty": 16539,
         "sku_count": 1501,
         "product_count": 1501
       },
@@ -37392,7 +37392,7 @@
         "title": "Men's Sunglasses",
         "handle": "mens-sunglasses",
         "legacy_id": "410150076670",
-        "total_qty": 4553,
+        "total_qty": 4551,
         "sku_count": 523,
         "product_count": 523
       },
@@ -37448,7 +37448,7 @@
         "title": "Unisex Sunglasses",
         "handle": "unisex-sunglasses",
         "legacy_id": "410150011134",
-        "total_qty": 3143,
+        "total_qty": 3142,
         "sku_count": 235,
         "product_count": 235
       },
@@ -37456,7 +37456,7 @@
         "title": "NIKE",
         "handle": "nike",
         "legacy_id": "391775125758",
-        "total_qty": 708,
+        "total_qty": 707,
         "sku_count": 122,
         "product_count": 122
       },
@@ -37480,7 +37480,7 @@
         "title": "CARRERA",
         "handle": "carrera",
         "legacy_id": "391773749502",
-        "total_qty": 1389,
+        "total_qty": 1388,
         "sku_count": 104,
         "product_count": 104
       },
@@ -37800,7 +37800,7 @@
         "title": "COCO SONG",
         "handle": "coco-song",
         "legacy_id": "467688259838",
-        "total_qty": 889,
+        "total_qty": 888,
         "sku_count": 149,
         "product_count": 149
       },
@@ -37992,7 +37992,7 @@
         "title": "JAGUAR",
         "handle": "jaguar",
         "legacy_id": "475760034046",
-        "total_qty": 1174,
+        "total_qty": 1173,
         "sku_count": 132,
         "product_count": 132
       },
@@ -38088,7 +38088,7 @@
         "title": "CELINE",
         "handle": "celine",
         "legacy_id": "483191193854",
-        "total_qty": 320,
+        "total_qty": 319,
         "sku_count": 50,
         "product_count": 50
       },
@@ -38224,7 +38224,7 @@
         "title": "CUTLER AND GROSS",
         "handle": "cutler-and-gross",
         "legacy_id": "512308904190",
-        "total_qty": 1195,
+        "total_qty": 1194,
         "sku_count": 59,
         "product_count": 59
       },
@@ -60992,7 +60992,7 @@
         "sku": "CARRERA 8056/S 0KB7/T4"
       },
       "gid://shopify/ProductVariant/47056115138814": {
-        "qty": 32,
+        "qty": 31,
         "product_title": "8056/S-0PJP/UZ",
         "sku": "CARRERA-8056/S-0PJP/UZ"
       },
@@ -93127,7 +93127,7 @@
         "sku": "JAGUAR-JG37369-6100"
       },
       "gid://shopify/ProductVariant/48963800858878": {
-        "qty": 13,
+        "qty": 12,
         "product_title": "JG37370-2100",
         "sku": "JAGUAR-JG37370-2100"
       },
@@ -95307,7 +95307,7 @@
         "sku": "CG-CGSN-0772V2-04"
       },
       "gid://shopify/ProductVariant/67667222298878": {
-        "qty": 32,
+        "qty": 31,
         "product_title": "CGSN-0772V2-52-05",
         "sku": "CG-CGSN-0772V2-05"
       },
@@ -96242,7 +96242,7 @@
         "sku": "CELINE-CL50131I-001-52"
       },
       "gid://shopify/ProductVariant/67989126152446": {
-        "qty": 3,
+        "qty": 2,
         "product_title": "CL50134I 52053",
         "sku": "CELINE-CL50134I-053-52"
       },
@@ -97052,7 +97052,7 @@
         "sku": "CS-FORGIVE-REASON-CV182.03-09"
       },
       "gid://shopify/ProductVariant/68043135484158": {
-        "qty": 3,
+        "qty": 2,
         "product_title": "FOR-LAST-CV087.02-09",
         "sku": "CS-FOR-LAST-CV087.02-09"
       },
@@ -97782,7 +97782,7 @@
         "sku": "NIKE-7182-317-51"
       },
       "gid://shopify/ProductVariant/68257938997502": {
-        "qty": 5,
+        "qty": 4,
         "product_title": "7242-N-001-53",
         "sku": "NIKE-7242-N-001-53"
       },
