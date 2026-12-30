@@ -37334,13 +37334,13 @@
     }
   },
   "current": {
-    "updated_at": "2026-12-29T19:08:31.285292+00:00",
+    "updated_at": "2026-12-30T00:33:07.400167+00:00",
     "collections": {
       "gid://shopify/Collection/391862550782": {
         "title": "Best selling products",
         "handle": "best-selling-collection",
         "legacy_id": "391862550782",
-        "total_qty": 84215,
+        "total_qty": 84222,
         "sku_count": 12443,
         "product_count": 12443
       },
@@ -37348,15 +37348,15 @@
         "title": "Men's Eyeglasses",
         "handle": "mens-eyeglasses",
         "legacy_id": "410150142206",
-        "total_qty": 84215,
-        "sku_count": 5117,
-        "product_count": 5117
+        "total_qty": 84222,
+        "sku_count": 5120,
+        "product_count": 5120
       },
       "gid://shopify/Collection/454431047934": {
         "title": "Unisex",
         "handle": "unisex",
         "legacy_id": "454431047934",
-        "total_qty": 21919,
+        "total_qty": 21915,
         "sku_count": 2695,
         "product_count": 2695
       },
@@ -37364,7 +37364,7 @@
         "title": "Havana",
         "handle": "havana",
         "legacy_id": "454449725694",
-        "total_qty": 1303,
+        "total_qty": 1302,
         "sku_count": 976,
         "product_count": 976
       },
@@ -37372,7 +37372,7 @@
         "title": "Eyeglasses",
         "handle": "eyeglasses",
         "legacy_id": "373525971198",
-        "total_qty": 58148,
+        "total_qty": 58141,
         "sku_count": 2456,
         "product_count": 2456
       },
@@ -37388,23 +37388,23 @@
         "title": "ALL",
         "handle": "all",
         "legacy_id": "391850787070",
-        "total_qty": 84215,
-        "sku_count": 3989,
-        "product_count": 3989
+        "total_qty": 84222,
+        "sku_count": 3992,
+        "product_count": 3992
       },
       "gid://shopify/Collection/391862518014": {
         "title": "New products",
         "handle": "new-collection",
         "legacy_id": "391862518014",
-        "total_qty": 83815,
-        "sku_count": 3589,
-        "product_count": 3589
+        "total_qty": 83820,
+        "sku_count": 3590,
+        "product_count": 3590
       },
       "gid://shopify/Collection/410149912830": {
         "title": "Women's Eyeglasses",
         "handle": "womens-eyeglasses-1",
         "legacy_id": "410149912830",
-        "total_qty": 11256,
+        "total_qty": 11255,
         "sku_count": 1056,
         "product_count": 1056
       },
@@ -37412,7 +37412,7 @@
         "title": "Women's Eyeglasses",
         "handle": "womens-eyeglasses",
         "legacy_id": "410151354622",
-        "total_qty": 11256,
+        "total_qty": 11255,
         "sku_count": 1056,
         "product_count": 1056
       },
@@ -37420,7 +37420,7 @@
         "title": "Luxury Brands",
         "handle": "luxury-brands",
         "legacy_id": "472161255678",
-        "total_qty": 3625,
+        "total_qty": 3623,
         "sku_count": 508,
         "product_count": 508
       },
@@ -37452,7 +37452,7 @@
         "title": "Unisex Eyeglasses",
         "handle": "unisex-eyeglasses",
         "legacy_id": "410150043902",
-        "total_qty": 18753,
+        "total_qty": 18751,
         "sku_count": 485,
         "product_count": 485
       },
@@ -37484,9 +37484,9 @@
         "title": "Sunglasses",
         "handle": "sunglasses",
         "legacy_id": "373525872894",
-        "total_qty": 16640,
-        "sku_count": 1527,
-        "product_count": 1527
+        "total_qty": 16654,
+        "sku_count": 1530,
+        "product_count": 1530
       },
       "gid://shopify/Collection/391775912190": {
         "title": "TOMMY HILFIGER",
@@ -37500,9 +37500,9 @@
         "title": "Men's Sunglasses",
         "handle": "mens-sunglasses",
         "legacy_id": "410150076670",
-        "total_qty": 4524,
-        "sku_count": 524,
-        "product_count": 524
+        "total_qty": 4548,
+        "sku_count": 527,
+        "product_count": 527
       },
       "gid://shopify/Collection/391774109950": {
         "title": "DRAGON",
@@ -37532,7 +37532,7 @@
         "title": "Women's Sunglasses",
         "handle": "womens-sunglasses",
         "legacy_id": "410149978366",
-        "total_qty": 8999,
+        "total_qty": 8991,
         "sku_count": 764,
         "product_count": 764
       },
@@ -37548,7 +37548,7 @@
         "title": "LACOSTE",
         "handle": "lacoste",
         "legacy_id": "393068577022",
-        "total_qty": 554,
+        "total_qty": 553,
         "sku_count": 106,
         "product_count": 106
       },
@@ -37556,7 +37556,7 @@
         "title": "Unisex Sunglasses",
         "handle": "unisex-sunglasses",
         "legacy_id": "410150011134",
-        "total_qty": 3146,
+        "total_qty": 3144,
         "sku_count": 239,
         "product_count": 239
       },
@@ -37564,7 +37564,7 @@
         "title": "NIKE",
         "handle": "nike",
         "legacy_id": "391775125758",
-        "total_qty": 675,
+        "total_qty": 674,
         "sku_count": 120,
         "product_count": 120
       },
@@ -37588,7 +37588,7 @@
         "title": "CARRERA",
         "handle": "carrera",
         "legacy_id": "391773749502",
-        "total_qty": 1380,
+        "total_qty": 1377,
         "sku_count": 104,
         "product_count": 104
       },
@@ -37660,7 +37660,7 @@
         "title": "MARC JACOBS",
         "handle": "marc-jacobs",
         "legacy_id": "391774732542",
-        "total_qty": 625,
+        "total_qty": 624,
         "sku_count": 105,
         "product_count": 105
       },
@@ -37668,7 +37668,7 @@
         "title": "QUAY",
         "handle": "quay",
         "legacy_id": "472482939134",
-        "total_qty": 1641,
+        "total_qty": 1640,
         "sku_count": 85,
         "product_count": 85
       },
@@ -37780,7 +37780,7 @@
         "title": "PIERRE CARDIN",
         "handle": "pierre-cardin",
         "legacy_id": "408975540478",
-        "total_qty": 66,
+        "total_qty": 65,
         "sku_count": 17,
         "product_count": 17
       },
@@ -37948,7 +37948,7 @@
         "title": "DKNY",
         "handle": "dkny",
         "legacy_id": "395943870718",
-        "total_qty": 531,
+        "total_qty": 530,
         "sku_count": 82,
         "product_count": 82
       },
@@ -38004,7 +38004,7 @@
         "title": "QUIKSILVER",
         "handle": "quiksilver",
         "legacy_id": "474031259902",
-        "total_qty": 119,
+        "total_qty": 118,
         "sku_count": 22,
         "product_count": 22
       },
@@ -38092,7 +38092,7 @@
         "title": "JAGUAR",
         "handle": "jaguar",
         "legacy_id": "475760034046",
-        "total_qty": 1165,
+        "total_qty": 1164,
         "sku_count": 131,
         "product_count": 131
       },
@@ -38100,7 +38100,7 @@
         "title": "LONGCHAMP",
         "handle": "longchamp",
         "legacy_id": "476032958718",
-        "total_qty": 796,
+        "total_qty": 795,
         "sku_count": 84,
         "product_count": 84
       },
@@ -38180,7 +38180,7 @@
         "title": "ELTON JOHN",
         "handle": "elton-john",
         "legacy_id": "482187051262",
-        "total_qty": 1929,
+        "total_qty": 1925,
         "sku_count": 74,
         "product_count": 74
       },
@@ -38244,7 +38244,7 @@
         "title": "New Arrivals",
         "handle": "new-arrivals",
         "legacy_id": "407946952958",
-        "total_qty": 1930,
+        "total_qty": 1928,
         "sku_count": 350,
         "product_count": 350
       },
@@ -38292,9 +38292,9 @@
         "title": "CHAMPION",
         "handle": "champion-1",
         "legacy_id": "425337389310",
-        "total_qty": 158,
-        "sku_count": 23,
-        "product_count": 23
+        "total_qty": 184,
+        "sku_count": 26,
+        "product_count": 26
       },
       "gid://shopify/Collection/425337192702": {
         "title": "NICOLE MILLER",
@@ -38340,7 +38340,7 @@
         "title": "LOEWE",
         "handle": "loewe",
         "legacy_id": "512782860542",
-        "total_qty": 170,
+        "total_qty": 169,
         "sku_count": 19,
         "product_count": 19
       },
@@ -38348,7 +38348,7 @@
         "title": "RAY BAN",
         "handle": "ray-ban",
         "legacy_id": "391775387902",
-        "total_qty": 152,
+        "total_qty": 151,
         "sku_count": 17,
         "product_count": 17
       },
@@ -38356,7 +38356,7 @@
         "title": "TOM FORD",
         "handle": "tom-ford",
         "legacy_id": "411443233022",
-        "total_qty": 131,
+        "total_qty": 130,
         "sku_count": 27,
         "product_count": 27
       },
@@ -47065,7 +47065,7 @@
         "sku": "CARRERA FLAGLAB 13 0003/IR"
       },
       "gid://shopify/ProductVariant/45539350642942": {
-        "qty": 112,
+        "qty": 111,
         "product_title": "FLAGLAB-13-0086-HA",
         "sku": "CARRERA-FLAGLAB-13-0086/HA"
       },
@@ -47155,7 +47155,7 @@
         "sku": "CARRERA-CARDUC-012/S-00A4/UZ"
       },
       "gid://shopify/ProductVariant/45606141067518": {
-        "qty": 33,
+        "qty": 31,
         "product_title": "CARDUC-012-S-0807-IR",
         "sku": "CARDUC-012/S-0807/IR"
       },
@@ -54370,7 +54370,7 @@
         "sku": "PC-6844-0J7D-59"
       },
       "gid://shopify/ProductVariant/46539117691134": {
-        "qty": 5,
+        "qty": 4,
         "product_title": "6868-0R80-58",
         "sku": "PC-6868-0R80-58"
       },
@@ -61905,7 +61905,7 @@
         "sku": "LACOSTE-L961S-400"
       },
       "gid://shopify/ProductVariant/47077729435902": {
-        "qty": 4,
+        "qty": 3,
         "product_title": "L6002S-970",
         "sku": "LACOSTE-L6002S-970"
       },
@@ -68965,7 +68965,7 @@
         "sku": "QUIKSILVER-QS2009-GRY-52"
       },
       "gid://shopify/ProductVariant/47484457713918": {
-        "qty": 2,
+        "qty": 1,
         "product_title": "QS2016 GREEN/NAVY 51/20-145",
         "sku": "QUIKSILVER-QS2016-GRN/NV-51"
       },
@@ -71605,7 +71605,7 @@
         "sku": "JAGUAR-JG31523-4717-51"
       },
       "gid://shopify/ProductVariant/47589022007550": {
-        "qty": 13,
+        "qty": 12,
         "product_title": "JG31523-5073-51",
         "sku": "JAGUAR-JG31523-5073-51"
       },
@@ -81480,7 +81480,7 @@
         "sku": "EJ-TECHIE1-TERTNY"
       },
       "gid://shopify/ProductVariant/48094433313022": {
-        "qty": 74,
+        "qty": 70,
         "product_title": "TECHIE2-TRTSY",
         "sku": "EJ-TECHIE2-TRTSY"
       },
@@ -83215,7 +83215,7 @@
         "sku": "QUAY-OG-OF-2525-GRY-RX"
       },
       "gid://shopify/ProductVariant/48145128915198": {
-        "qty": 25,
+        "qty": 24,
         "product_title": "FIRST DRAFT RX-80556",
         "sku": "QUAY-OG-OF-2703-DTRT/RX"
       },
@@ -93505,17 +93505,17 @@
         "sku": "CHAMPION-GAMEX-C03"
       },
       "gid://shopify/ProductVariant/48983155966206": {
-        "qty": 0,
+        "qty": 9,
         "product_title": "IGNITE-C01",
         "sku": "CHAMPION-IGNITE-C01"
       },
       "gid://shopify/ProductVariant/48983156195582": {
-        "qty": 0,
+        "qty": 10,
         "product_title": "IGNITE-C02",
         "sku": "CHAMPION-IGNITE-C02"
       },
       "gid://shopify/ProductVariant/48983156228350": {
-        "qty": 0,
+        "qty": 7,
         "product_title": "IGNITE-C03",
         "sku": "CHAMPION-IGNITE-C03"
       },
@@ -94170,7 +94170,7 @@
         "sku": "DKNY-DK5068-400-52"
       },
       "gid://shopify/ProductVariant/67613230530814": {
-        "qty": 4,
+        "qty": 3,
         "product_title": "DK5068-N-001-52",
         "sku": "DKNY-DK5068-N-001-52"
       },
@@ -96270,7 +96270,7 @@
         "sku": "RB-0RX5435-8382-56"
       },
       "gid://shopify/ProductVariant/67981465190654": {
-        "qty": 11,
+        "qty": 10,
         "product_title": "0RX5435-8383-54",
         "sku": "RB-0RX5435-8383-54"
       },
@@ -97820,7 +97820,7 @@
         "sku": "NIKE-7163-N-456-55"
       },
       "gid://shopify/ProductVariant/68257936277758": {
-        "qty": 8,
+        "qty": 7,
         "product_title": "7170-N-001-56",
         "sku": "NIKE-7170-N-001-56"
       },
@@ -98375,7 +98375,7 @@
         "sku": "TF-FT1309-0008A"
       },
       "gid://shopify/ProductVariant/68353702920446": {
-        "qty": 6,
+        "qty": 5,
         "product_title": "FT1314-5101A",
         "sku": "TF-FT1314-5101A"
       },
@@ -98750,7 +98750,7 @@
         "sku": "MJ-MARC-791/F/S-FWM/HA"
       },
       "gid://shopify/ProductVariant/68367816163582": {
-        "qty": 9,
+        "qty": 8,
         "product_title": "MARC-792/F/S-WR7/IR",
         "sku": "MJ-MARC-792/F/S-WR7/IR"
       },
@@ -100135,7 +100135,7 @@
         "sku": "LONGCHAMP-LO796S-617"
       },
       "gid://shopify/ProductVariant/68623882289406": {
-        "qty": 2,
+        "qty": 1,
         "product_title": "LO796S-744",
         "sku": "LONGCHAMP-LO796S-744"
       },
@@ -100545,7 +100545,7 @@
         "sku": "LOEWE-LW40140U-59A"
       },
       "gid://shopify/ProductVariant/68732364488958": {
-        "qty": 10,
+        "qty": 9,
         "product_title": "LW40144U-53V",
         "sku": "LOEWE-LW40144U-53V"
       },
