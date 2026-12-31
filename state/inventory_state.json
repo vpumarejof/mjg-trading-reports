@@ -37334,7 +37334,7 @@
     }
   },
   "current": {
-    "updated_at": "2026-12-30T21:31:28.918977+00:00",
+    "updated_at": "2026-12-31T01:56:41.159071+00:00",
     "collections": {
       "gid://shopify/Collection/391862550782": {
         "title": "Best selling products",
@@ -37373,8 +37373,8 @@
         "handle": "eyeglasses",
         "legacy_id": "373525971198",
         "total_qty": 58019,
-        "sku_count": 2440,
-        "product_count": 2440
+        "sku_count": 2441,
+        "product_count": 2441
       },
       "gid://shopify/Collection/391775289598": {
         "title": "PRADA",
@@ -37389,16 +37389,16 @@
         "handle": "all",
         "legacy_id": "391850787070",
         "total_qty": 84041,
-        "sku_count": 3975,
-        "product_count": 3975
+        "sku_count": 3976,
+        "product_count": 3976
       },
       "gid://shopify/Collection/391862518014": {
         "title": "New products",
         "handle": "new-collection",
         "legacy_id": "391862518014",
         "total_qty": 83643,
-        "sku_count": 3577,
-        "product_count": 3577
+        "sku_count": 3578,
+        "product_count": 3578
       },
       "gid://shopify/Collection/410149912830": {
         "title": "Women's Eyeglasses",
@@ -37549,8 +37549,8 @@
         "handle": "lacoste",
         "legacy_id": "393068577022",
         "total_qty": 549,
-        "sku_count": 106,
-        "product_count": 106
+        "sku_count": 107,
+        "product_count": 107
       },
       "gid://shopify/Collection/410150011134": {
         "title": "Unisex Sunglasses",
@@ -57670,7 +57670,7 @@
         "sku": "LACOSTE-L2286-201-53"
       },
       "gid://shopify/ProductVariant/46674957271294": {
-        "qty": 0,
+        "qty": 2,
         "product_title": "L2296-002-55",
         "sku": "LACOSTE-L2296-002-55"
       },
@@ -94210,7 +94210,7 @@
         "sku": "LACOSTE-L2285E-N-002-54"
       },
       "gid://shopify/ProductVariant/67613230956798": {
-        "qty": 6,
+        "qty": 4,
         "product_title": "L2296-N-002-55",
         "sku": "LACOSTE-L2296-N-002-55"
       },
