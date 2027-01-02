@@ -37334,13 +37334,13 @@
     }
   },
   "current": {
-    "updated_at": "2027-01-02T13:11:12.749877+00:00",
+    "updated_at": "2027-01-02T18:56:35.199788+00:00",
     "collections": {
       "gid://shopify/Collection/391862550782": {
         "title": "Best selling products",
         "handle": "best-selling-collection",
         "legacy_id": "391862550782",
-        "total_qty": 83756,
+        "total_qty": 83741,
         "sku_count": 12443,
         "product_count": 12443
       },
@@ -37348,15 +37348,15 @@
         "title": "Men's Eyeglasses",
         "handle": "mens-eyeglasses",
         "legacy_id": "410150142206",
-        "total_qty": 83756,
-        "sku_count": 5099,
-        "product_count": 5099
+        "total_qty": 83741,
+        "sku_count": 5096,
+        "product_count": 5096
       },
       "gid://shopify/Collection/454431047934": {
         "title": "Unisex",
         "handle": "unisex",
         "legacy_id": "454431047934",
-        "total_qty": 21870,
+        "total_qty": 21869,
         "sku_count": 2695,
         "product_count": 2695
       },
@@ -37364,7 +37364,7 @@
         "title": "Havana",
         "handle": "havana",
         "legacy_id": "454449725694",
-        "total_qty": 1268,
+        "total_qty": 1266,
         "sku_count": 976,
         "product_count": 976
       },
@@ -37372,9 +37372,9 @@
         "title": "Eyeglasses",
         "handle": "eyeglasses",
         "legacy_id": "373525971198",
-        "total_qty": 57843,
-        "sku_count": 2429,
-        "product_count": 2429
+        "total_qty": 57836,
+        "sku_count": 2427,
+        "product_count": 2427
       },
       "gid://shopify/Collection/391775289598": {
         "title": "PRADA",
@@ -37388,41 +37388,41 @@
         "title": "ALL",
         "handle": "all",
         "legacy_id": "391850787070",
-        "total_qty": 83756,
-        "sku_count": 3964,
-        "product_count": 3964
+        "total_qty": 83741,
+        "sku_count": 3960,
+        "product_count": 3960
       },
       "gid://shopify/Collection/391862518014": {
         "title": "New products",
         "handle": "new-collection",
         "legacy_id": "391862518014",
-        "total_qty": 83354,
-        "sku_count": 3562,
-        "product_count": 3562
+        "total_qty": 83342,
+        "sku_count": 3561,
+        "product_count": 3561
       },
       "gid://shopify/Collection/410149912830": {
         "title": "Women's Eyeglasses",
         "handle": "womens-eyeglasses-1",
         "legacy_id": "410149912830",
-        "total_qty": 11064,
-        "sku_count": 1039,
-        "product_count": 1039
+        "total_qty": 11060,
+        "sku_count": 1038,
+        "product_count": 1038
       },
       "gid://shopify/Collection/410151354622": {
         "title": "Women's Eyeglasses",
         "handle": "womens-eyeglasses",
         "legacy_id": "410151354622",
-        "total_qty": 11064,
-        "sku_count": 1039,
-        "product_count": 1039
+        "total_qty": 11060,
+        "sku_count": 1038,
+        "product_count": 1038
       },
       "gid://shopify/Collection/472161255678": {
         "title": "Luxury Brands",
         "handle": "luxury-brands",
         "legacy_id": "472161255678",
-        "total_qty": 3555,
-        "sku_count": 504,
-        "product_count": 504
+        "total_qty": 3554,
+        "sku_count": 503,
+        "product_count": 503
       },
       "gid://shopify/Collection/391854031102": {
         "title": "Women's",
@@ -37484,9 +37484,9 @@
         "title": "Sunglasses",
         "handle": "sunglasses",
         "legacy_id": "373525872894",
-        "total_qty": 16496,
-        "sku_count": 1529,
-        "product_count": 1529
+        "total_qty": 16488,
+        "sku_count": 1527,
+        "product_count": 1527
       },
       "gid://shopify/Collection/391775912190": {
         "title": "TOMMY HILFIGER",
@@ -37500,9 +37500,9 @@
         "title": "Men's Sunglasses",
         "handle": "mens-sunglasses",
         "legacy_id": "410150076670",
-        "total_qty": 4494,
-        "sku_count": 527,
-        "product_count": 527
+        "total_qty": 4489,
+        "sku_count": 526,
+        "product_count": 526
       },
       "gid://shopify/Collection/391774109950": {
         "title": "DRAGON",
@@ -37516,9 +37516,9 @@
         "title": "SALE",
         "handle": "sale",
         "legacy_id": "513305313534",
-        "total_qty": 826,
-        "sku_count": 62,
-        "product_count": 62
+        "total_qty": 825,
+        "sku_count": 61,
+        "product_count": 61
       },
       "gid://shopify/Collection/391775715582": {
         "title": "SALVATORE FERRAGAMO",
@@ -37532,9 +37532,9 @@
         "title": "Women's Sunglasses",
         "handle": "womens-sunglasses",
         "legacy_id": "410149978366",
-        "total_qty": 8917,
-        "sku_count": 764,
-        "product_count": 764
+        "total_qty": 8915,
+        "sku_count": 763,
+        "product_count": 763
       },
       "gid://shopify/Collection/391853998334": {
         "title": "Men's",
@@ -37548,7 +37548,7 @@
         "title": "LACOSTE",
         "handle": "lacoste",
         "legacy_id": "393068577022",
-        "total_qty": 545,
+        "total_qty": 544,
         "sku_count": 107,
         "product_count": 107
       },
@@ -37556,7 +37556,7 @@
         "title": "Unisex Sunglasses",
         "handle": "unisex-sunglasses",
         "legacy_id": "410150011134",
-        "total_qty": 3123,
+        "total_qty": 3122,
         "sku_count": 239,
         "product_count": 239
       },
@@ -37564,7 +37564,7 @@
         "title": "NIKE",
         "handle": "nike",
         "legacy_id": "391775125758",
-        "total_qty": 644,
+        "total_qty": 642,
         "sku_count": 115,
         "product_count": 115
       },
@@ -37660,7 +37660,7 @@
         "title": "MARC JACOBS",
         "handle": "marc-jacobs",
         "legacy_id": "391774732542",
-        "total_qty": 608,
+        "total_qty": 607,
         "sku_count": 105,
         "product_count": 105
       },
@@ -37780,7 +37780,7 @@
         "title": "PIERRE CARDIN",
         "handle": "pierre-cardin",
         "legacy_id": "408975540478",
-        "total_qty": 64,
+        "total_qty": 63,
         "sku_count": 17,
         "product_count": 17
       },
@@ -37788,7 +37788,7 @@
         "title": "MOSCHINO",
         "handle": "moschino",
         "legacy_id": "395943837950",
-        "total_qty": 406,
+        "total_qty": 405,
         "sku_count": 50,
         "product_count": 50
       },
@@ -37796,7 +37796,7 @@
         "title": "MISSONI",
         "handle": "missoni",
         "legacy_id": "408673911038",
-        "total_qty": 854,
+        "total_qty": 853,
         "sku_count": 80,
         "product_count": 80
       },
@@ -37872,14 +37872,6 @@
         "sku_count": 24,
         "product_count": 24
       },
-      "gid://shopify/Collection/402638668030": {
-        "title": "CHESTERFIELD",
-        "handle": "chesterfield",
-        "legacy_id": "402638668030",
-        "total_qty": 1,
-        "sku_count": 1,
-        "product_count": 1
-      },
       "gid://shopify/Collection/466916409598": {
         "title": "NOMAD-MOREL",
         "handle": "nomad-morel",
@@ -37908,7 +37900,7 @@
         "title": "COCO SONG",
         "handle": "coco-song",
         "legacy_id": "467688259838",
-        "total_qty": 842,
+        "total_qty": 841,
         "sku_count": 144,
         "product_count": 144
       },
@@ -37924,7 +37916,7 @@
         "title": "VERSACE",
         "handle": "versace",
         "legacy_id": "391776010494",
-        "total_qty": 212,
+        "total_qty": 211,
         "sku_count": 43,
         "product_count": 43
       },
@@ -38204,17 +38196,17 @@
         "title": "MONTBLANC",
         "handle": "mont-blanc",
         "legacy_id": "391775027454",
-        "total_qty": 115,
-        "sku_count": 34,
-        "product_count": 34
+        "total_qty": 114,
+        "sku_count": 33,
+        "product_count": 33
       },
       "gid://shopify/Collection/484454269182": {
         "title": "Relabeled",
         "handle": "relabeled",
         "legacy_id": "484454269182",
-        "total_qty": 166,
-        "sku_count": 93,
-        "product_count": 93
+        "total_qty": 165,
+        "sku_count": 92,
+        "product_count": 92
       },
       "gid://shopify/Collection/409354371326": {
         "title": "Goliath",
@@ -38268,7 +38260,7 @@
         "title": "POLAROID",
         "handle": "polaroid",
         "legacy_id": "396440076542",
-        "total_qty": 118,
+        "total_qty": 117,
         "sku_count": 20,
         "product_count": 20
       },
@@ -38316,7 +38308,7 @@
         "title": "NAUTICA",
         "handle": "nautica",
         "legacy_id": "408975638782",
-        "total_qty": 320,
+        "total_qty": 319,
         "sku_count": 51,
         "product_count": 51
       },
@@ -38332,9 +38324,9 @@
         "title": "CUTLER AND GROSS",
         "handle": "cutler-and-gross",
         "legacy_id": "512308904190",
-        "total_qty": 1087,
-        "sku_count": 59,
-        "product_count": 59
+        "total_qty": 1086,
+        "sku_count": 58,
+        "product_count": 58
       },
       "gid://shopify/Collection/512782860542": {
         "title": "LOEWE",
@@ -38359,6 +38351,14 @@
         "total_qty": 120,
         "sku_count": 27,
         "product_count": 27
+      },
+      "gid://shopify/Collection/402638668030": {
+        "title": "CHESTERFIELD",
+        "handle": "chesterfield",
+        "legacy_id": "402638668030",
+        "total_qty": 0,
+        "sku_count": 0,
+        "product_count": 0
       },
       "gid://shopify/Collection/466401853694": {
         "title": "FLEXON",
@@ -54370,7 +54370,7 @@
         "sku": "PC-6844-0J7D-59"
       },
       "gid://shopify/ProductVariant/46539117691134": {
-        "qty": 4,
+        "qty": 3,
         "product_title": "6868-0R80-58",
         "sku": "PC-6868-0R80-58"
       },
@@ -58580,7 +58580,7 @@
         "sku": "MISSONI-MIS-0091-0EX4-52"
       },
       "gid://shopify/ProductVariant/46754108735742": {
-        "qty": 11,
+        "qty": 10,
         "product_title": "MIS-0091-0SR8-52",
         "sku": "MISSONI-MIS-0091-0SR8-52"
       },
@@ -60210,7 +60210,7 @@
         "sku": "CARRERA-3038-0EX4-55"
       },
       "gid://shopify/ProductVariant/47010388377854": {
-        "qty": 1,
+        "qty": 0,
         "product_title": "CH-101XL-0YB73-56",
         "sku": "CHESTERFIELD-CH-101XL-0YB7-56"
       },
@@ -80060,7 +80060,7 @@
         "sku": "MJ-MARC-710-807-51"
       },
       "gid://shopify/ProductVariant/48011619303678": {
-        "qty": 4,
+        "qty": 3,
         "product_title": "MARC-711/F-086/51",
         "sku": "MJ-MARC-711/F-086-51"
       },
@@ -85890,7 +85890,7 @@
         "sku": "MONTBLANC-MB0258SA-002_R"
       },
       "gid://shopify/ProductVariant/48301172556030": {
-        "qty": 1,
+        "qty": 0,
         "product_title": "MB0260S-003-RELABELED",
         "sku": "MONTBLANC-MB0260S-003_R"
       },
@@ -91060,7 +91060,7 @@
         "sku": "MOSCHINO-MOS181/S-PJP/9O"
       },
       "gid://shopify/ProductVariant/48683731157246": {
-        "qty": 6,
+        "qty": 5,
         "product_title": "PLD-6207/S-ZI9/M9",
         "sku": "POLAROID-PLD-6207/S-ZI9/M9"
       },
@@ -94575,7 +94575,7 @@
         "sku": "NAUTICA-N107SP-040"
       },
       "gid://shopify/ProductVariant/67613238788350": {
-        "qty": 5,
+        "qty": 4,
         "product_title": "N6257S-206",
         "sku": "NAUTICA-N6257S-206"
       },
@@ -94830,7 +94830,7 @@
         "sku": "TF-TF2217-8015-53"
       },
       "gid://shopify/ProductVariant/67613649895678": {
-        "qty": 1,
+        "qty": 0,
         "product_title": "TF2220BF-800252",
         "sku": "TF-TF2220BF-8002-52"
       },
@@ -95725,7 +95725,7 @@
         "sku": "CG-CGSN-9101-04"
       },
       "gid://shopify/ProductVariant/67667226951934": {
-        "qty": 1,
+        "qty": 0,
         "product_title": "CGSN-9126-48-A9",
         "sku": "CG-CGSN-9126-A9"
       },
@@ -95935,7 +95935,7 @@
         "sku": "MOSCHINO-MOS187/S-807/IR"
       },
       "gid://shopify/ProductVariant/67726355136766": {
-        "qty": 12,
+        "qty": 11,
         "product_title": "MOS187/S-EX4/70",
         "sku": "MOSCHINO-MOS187/S-EX4/70"
       },
@@ -97520,7 +97520,7 @@
         "sku": "CS-SPARKLING-GIRL-CV197.04-09"
       },
       "gid://shopify/ProductVariant/68043182670078": {
-        "qty": 5,
+        "qty": 4,
         "product_title": "WILD-FLOWERS-CV200.03-09",
         "sku": "CS-WILD-FLOWERS-CV200.03-09"
       },
@@ -97810,7 +97810,7 @@
         "sku": "NIKE-7117-N-006-54"
       },
       "gid://shopify/ProductVariant/68257936146686": {
-        "qty": 6,
+        "qty": 5,
         "product_title": "7163-N-010-55",
         "sku": "NIKE-7163-N-010-55"
       },
@@ -98100,7 +98100,7 @@
         "sku": "LACOSTE-L6060S-N-210"
       },
       "gid://shopify/ProductVariant/68257943290110": {
-        "qty": 2,
+        "qty": 1,
         "product_title": "L6074S-410",
         "sku": "LACOSTE-L6074S-410"
       },
@@ -98230,7 +98230,7 @@
         "sku": "VERSACE-0VE2182-12526F43"
       },
       "gid://shopify/ProductVariant/68351703515390": {
-        "qty": 5,
+        "qty": 4,
         "product_title": "0VE2227-10028159",
         "sku": "VERSACE-0VE2227-10028159"
       },
@@ -99435,7 +99435,7 @@
         "sku": "NIKE-IB3520X-084"
       },
       "gid://shopify/ProductVariant/68479377932542": {
-        "qty": 4,
+        "qty": 3,
         "product_title": "IF2487X N 010 MAVERICK RGE",
         "sku": "NIKE-IF2487X-N-010"
       },
