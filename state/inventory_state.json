@@ -37334,13 +37334,13 @@
     }
   },
   "current": {
-    "updated_at": "2027-01-02T05:59:25.941139+00:00",
+    "updated_at": "2027-01-02T13:11:12.749877+00:00",
     "collections": {
       "gid://shopify/Collection/391862550782": {
         "title": "Best selling products",
         "handle": "best-selling-collection",
         "legacy_id": "391862550782",
-        "total_qty": 83761,
+        "total_qty": 83756,
         "sku_count": 12443,
         "product_count": 12443
       },
@@ -37348,7 +37348,7 @@
         "title": "Men's Eyeglasses",
         "handle": "mens-eyeglasses",
         "legacy_id": "410150142206",
-        "total_qty": 83761,
+        "total_qty": 83756,
         "sku_count": 5099,
         "product_count": 5099
       },
@@ -37356,7 +37356,7 @@
         "title": "Unisex",
         "handle": "unisex",
         "legacy_id": "454431047934",
-        "total_qty": 21871,
+        "total_qty": 21870,
         "sku_count": 2695,
         "product_count": 2695
       },
@@ -37364,7 +37364,7 @@
         "title": "Havana",
         "handle": "havana",
         "legacy_id": "454449725694",
-        "total_qty": 1269,
+        "total_qty": 1268,
         "sku_count": 976,
         "product_count": 976
       },
@@ -37372,9 +37372,9 @@
         "title": "Eyeglasses",
         "handle": "eyeglasses",
         "legacy_id": "373525971198",
-        "total_qty": 57846,
-        "sku_count": 2430,
-        "product_count": 2430
+        "total_qty": 57843,
+        "sku_count": 2429,
+        "product_count": 2429
       },
       "gid://shopify/Collection/391775289598": {
         "title": "PRADA",
@@ -37388,15 +37388,15 @@
         "title": "ALL",
         "handle": "all",
         "legacy_id": "391850787070",
-        "total_qty": 83761,
-        "sku_count": 3965,
-        "product_count": 3965
+        "total_qty": 83756,
+        "sku_count": 3964,
+        "product_count": 3964
       },
       "gid://shopify/Collection/391862518014": {
         "title": "New products",
         "handle": "new-collection",
         "legacy_id": "391862518014",
-        "total_qty": 83358,
+        "total_qty": 83354,
         "sku_count": 3562,
         "product_count": 3562
       },
@@ -37404,7 +37404,7 @@
         "title": "Women's Eyeglasses",
         "handle": "womens-eyeglasses-1",
         "legacy_id": "410149912830",
-        "total_qty": 11065,
+        "total_qty": 11064,
         "sku_count": 1039,
         "product_count": 1039
       },
@@ -37412,7 +37412,7 @@
         "title": "Women's Eyeglasses",
         "handle": "womens-eyeglasses",
         "legacy_id": "410151354622",
-        "total_qty": 11065,
+        "total_qty": 11064,
         "sku_count": 1039,
         "product_count": 1039
       },
@@ -37420,9 +37420,9 @@
         "title": "Luxury Brands",
         "handle": "luxury-brands",
         "legacy_id": "472161255678",
-        "total_qty": 3557,
-        "sku_count": 505,
-        "product_count": 505
+        "total_qty": 3555,
+        "sku_count": 504,
+        "product_count": 504
       },
       "gid://shopify/Collection/391854031102": {
         "title": "Women's",
@@ -37444,7 +37444,7 @@
         "title": "GUCCI",
         "handle": "gucci",
         "legacy_id": "421341364478",
-        "total_qty": 446,
+        "total_qty": 445,
         "sku_count": 320,
         "product_count": 320
       },
@@ -37484,7 +37484,7 @@
         "title": "Sunglasses",
         "handle": "sunglasses",
         "legacy_id": "373525872894",
-        "total_qty": 16498,
+        "total_qty": 16496,
         "sku_count": 1529,
         "product_count": 1529
       },
@@ -37500,7 +37500,7 @@
         "title": "Men's Sunglasses",
         "handle": "mens-sunglasses",
         "legacy_id": "410150076670",
-        "total_qty": 4495,
+        "total_qty": 4494,
         "sku_count": 527,
         "product_count": 527
       },
@@ -37524,9 +37524,9 @@
         "title": "SALVATORE FERRAGAMO",
         "handle": "salvatore-ferragamo",
         "legacy_id": "391775715582",
-        "total_qty": 462,
-        "sku_count": 47,
-        "product_count": 47
+        "total_qty": 461,
+        "sku_count": 46,
+        "product_count": 46
       },
       "gid://shopify/Collection/410149978366": {
         "title": "Women's Sunglasses",
@@ -37556,7 +37556,7 @@
         "title": "Unisex Sunglasses",
         "handle": "unisex-sunglasses",
         "legacy_id": "410150011134",
-        "total_qty": 3124,
+        "total_qty": 3123,
         "sku_count": 239,
         "product_count": 239
       },
@@ -37716,7 +37716,7 @@
         "title": "Gucci",
         "handle": "gucci-1",
         "legacy_id": "407282450686",
-        "total_qty": 446,
+        "total_qty": 445,
         "sku_count": 93,
         "product_count": 93
       },
@@ -38124,7 +38124,7 @@
         "title": "CONVERSE",
         "handle": "converse",
         "legacy_id": "391773978878",
-        "total_qty": 345,
+        "total_qty": 344,
         "sku_count": 81,
         "product_count": 81
       },
@@ -38292,7 +38292,7 @@
         "title": "CHAMPION",
         "handle": "champion-1",
         "legacy_id": "425337389310",
-        "total_qty": 182,
+        "total_qty": 181,
         "sku_count": 26,
         "product_count": 26
       },
@@ -38332,7 +38332,7 @@
         "title": "CUTLER AND GROSS",
         "handle": "cutler-and-gross",
         "legacy_id": "512308904190",
-        "total_qty": 1088,
+        "total_qty": 1087,
         "sku_count": 59,
         "product_count": 59
       },
@@ -60970,7 +60970,7 @@
         "sku": "SF-SF2952N-261-53"
       },
       "gid://shopify/ProductVariant/47027374358782": {
-        "qty": 1,
+        "qty": 0,
         "product_title": "SF2984-613-53",
         "sku": "SF-SF2984-613-53"
       },
@@ -84375,7 +84375,7 @@
         "sku": "GUCCI-GG0025O-015-58"
       },
       "gid://shopify/ProductVariant/48288329990398": {
-        "qty": 14,
+        "qty": 13,
         "product_title": "GG0025O-016-58",
         "sku": "GUCCI-GG0025O-016-58"
       },
@@ -93535,7 +93535,7 @@
         "sku": "CHAMPION-MELT-C03"
       },
       "gid://shopify/ProductVariant/48983156424958": {
-        "qty": 11,
+        "qty": 10,
         "product_title": "MOW-C01",
         "sku": "CHAMPION-MOW-C01"
       },
@@ -93995,7 +93995,7 @@
         "sku": "CONVERSE-CV5077-N-412-54"
       },
       "gid://shopify/ProductVariant/67613228663038": {
-        "qty": 7,
+        "qty": 6,
         "product_title": "CV5089-N-342-54",
         "sku": "CONVERSE-CV5089-N-342-54"
       },
@@ -95415,7 +95415,7 @@
         "sku": "CG-CGSN-0772V2-04"
       },
       "gid://shopify/ProductVariant/67667222298878": {
-        "qty": 31,
+        "qty": 30,
         "product_title": "CGSN-0772V2-52-05",
         "sku": "CG-CGSN-0772V2-05"
       },
